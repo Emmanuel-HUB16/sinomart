@@ -1,0 +1,747 @@
+[
+  {
+    "id": "sony",
+    "name": "Sony",
+    "logo": "/images/brands/sony.png",
+    "sections": [
+      "gaming",
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Sony is a recognized gaming brand.",
+    "popularity": 96
+  },
+  {
+    "id": "hp",
+    "name": "HP",
+    "logo": "/images/brands/hp.png",
+    "sections": [
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "HP is a recognized electronics brand.",
+    "popularity": 95.65
+  },
+  {
+    "id": "asus",
+    "name": "ASUS",
+    "logo": "/images/brands/asus.png",
+    "sections": [
+      "gaming",
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "ASUS is a recognized gaming brand.",
+    "popularity": 95.6
+  },
+  {
+    "id": "acer",
+    "name": "Acer",
+    "logo": "/images/brands/acer.png",
+    "sections": [
+      "gaming",
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Acer is a recognized gaming brand.",
+    "popularity": 95.55
+  },
+  {
+    "id": "ikea",
+    "name": "IKEA",
+    "logo": "/images/brands/ikea.png",
+    "sections": [
+      "home",
+      "home-kitchen",
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "IKEA is a recognized home brand.",
+    "popularity": 95
+  },
+  {
+    "id": "jbl",
+    "name": "JBL",
+    "logo": "/images/brands/jbl.png",
+    "sections": [
+      "gaming",
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "JBL is a recognized gaming brand.",
+    "popularity": 95
+  },
+  {
+    "id": "razer",
+    "name": "Razer",
+    "logo": "/images/brands/razer.png",
+    "sections": [
+      "gaming",
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Razer is a recognized gaming brand.",
+    "popularity": 94.85
+  },
+  {
+    "id": "xbox",
+    "name": "Xbox",
+    "logo": "/images/brands/xbox.png",
+    "sections": [
+      "gaming",
+      "deals"
+    ],
+    "country": "",
+    "description": "Xbox is a recognized gaming brand.",
+    "popularity": 94.85
+  },
+  {
+    "id": "lg",
+    "name": "LG",
+    "logo": "/images/brands/lg.png",
+    "sections": [
+      "home",
+      "electronics",
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "LG is a recognized home brand.",
+    "popularity": 93.9
+  },
+  {
+    "id": "dell",
+    "name": "Dell",
+    "logo": "/images/brands/dell.png",
+    "sections": [
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Dell is a recognized electronics brand.",
+    "popularity": 93.7
+  },
+  {
+    "id": "apple",
+    "name": "Apple",
+    "logo": "/images/brands/apple.png",
+    "sections": [
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Apple is a recognized electronics brand.",
+    "popularity": 93
+  },
+  {
+    "id": "nike",
+    "name": "Nike",
+    "logo": "/images/brands/nike.png",
+    "sections": [
+      "fashion",
+      "deals"
+    ],
+    "country": "",
+    "description": "Nike is a recognized fashion brand.",
+    "popularity": 93
+  },
+  {
+    "id": "puma",
+    "name": "Puma",
+    "logo": "/images/brands/puma.png",
+    "sections": [
+      "fashion",
+      "deals"
+    ],
+    "country": "",
+    "description": "Puma is a recognized fashion brand.",
+    "popularity": 92.9
+  },
+  {
+    "id": "oxo",
+    "name": "OXO",
+    "logo": "/images/brands/oxo.png",
+    "sections": [
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "OXO is a recognized home-kitchen brand.",
+    "popularity": 92.75
+  },
+  {
+    "id": "corsair",
+    "name": "Corsair",
+    "logo": "/images/brands/corsair.png",
+    "sections": [
+      "gaming",
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Corsair is a recognized gaming brand.",
+    "popularity": 92.7
+  },
+  {
+    "id": "tcl",
+    "name": "TCL",
+    "logo": "/images/brands/tcl.png",
+    "sections": [
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "TCL is a recognized electronics brand.",
+    "popularity": 92.7
+  },
+  {
+    "id": "lowe-s",
+    "name": "Lowe's",
+    "logo": "/images/brands/lowe-s.png",
+    "sections": [
+      "home",
+      "deals"
+    ],
+    "country": "",
+    "description": "Lowe's is a recognized home brand.",
+    "popularity": 92.5
+  },
+  {
+    "id": "target",
+    "name": "Target",
+    "logo": "/images/brands/target.png",
+    "sections": [
+      "home",
+      "home-kitchen",
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "Target is a recognized home brand.",
+    "popularity": 92.45
+  },
+  {
+    "id": "anker",
+    "name": "Anker",
+    "logo": "/images/brands/anker.png",
+    "sections": [
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Anker is a recognized electronics brand.",
+    "popularity": 92.25
+  },
+  {
+    "id": "wayfair",
+    "name": "Wayfair",
+    "logo": "/images/brands/wayfair.png",
+    "sections": [
+      "home",
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "Wayfair is a recognized home brand.",
+    "popularity": 91.95
+  },
+  {
+    "id": "nintendo",
+    "name": "Nintendo",
+    "logo": "/images/brands/nintendo.png",
+    "sections": [
+      "gaming",
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "Nintendo is a recognized gaming brand.",
+    "popularity": 91.9
+  },
+  {
+    "id": "logitech",
+    "name": "Logitech",
+    "logo": "/images/brands/logitech.png",
+    "sections": [
+      "gaming",
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Logitech is a recognized gaming brand.",
+    "popularity": 91.8
+  },
+  {
+    "id": "lenovo",
+    "name": "Lenovo",
+    "logo": "/images/brands/lenovo.png",
+    "sections": [
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Lenovo is a recognized electronics brand.",
+    "popularity": 91.6
+  },
+  {
+    "id": "gopro",
+    "name": "GoPro",
+    "logo": "/images/brands/gopro.png",
+    "sections": [
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "GoPro is a recognized electronics brand.",
+    "popularity": 91.55
+  },
+  {
+    "id": "walmart",
+    "name": "Walmart",
+    "logo": "/images/brands/walmart.png",
+    "sections": [
+      "home",
+      "home-kitchen",
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "Walmart is a recognized home brand.",
+    "popularity": 91.4
+  },
+  {
+    "id": "ninja",
+    "name": "Ninja",
+    "logo": "/images/brands/ninja.png",
+    "sections": [
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "Ninja is a recognized home-kitchen brand.",
+    "popularity": 91
+  },
+  {
+    "id": "adidas",
+    "name": "Adidas",
+    "logo": "/images/brands/adidas.png",
+    "sections": [
+      "fashion",
+      "deals"
+    ],
+    "country": "",
+    "description": "Adidas is a recognized fashion brand.",
+    "popularity": 90.95
+  },
+  {
+    "id": "microsoft",
+    "name": "Microsoft",
+    "logo": "/images/brands/microsoft.png",
+    "sections": [
+      "gaming",
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Microsoft is a recognized gaming brand.",
+    "popularity": 90.95
+  },
+  {
+    "id": "dyson",
+    "name": "Dyson",
+    "logo": "/images/brands/dyson.png",
+    "sections": [
+      "home",
+      "home-kitchen",
+      "beauty",
+      "deals"
+    ],
+    "country": "",
+    "description": "Dyson is a recognized home brand.",
+    "popularity": 90.85
+  },
+  {
+    "id": "shark",
+    "name": "Shark",
+    "logo": "/images/brands/shark.png",
+    "sections": [
+      "home",
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "Shark is a recognized home brand.",
+    "popularity": 90.8
+  },
+  {
+    "id": "bose",
+    "name": "Bose",
+    "logo": "/images/brands/bose.png",
+    "sections": [
+      "home",
+      "electronics",
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "Bose is a recognized home brand.",
+    "popularity": 90.55
+  },
+  {
+    "id": "h-m",
+    "name": "H&M",
+    "logo": "/images/brands/h-m.png",
+    "sections": [
+      "fashion",
+      "deals"
+    ],
+    "country": "",
+    "description": "H&M is a recognized fashion brand.",
+    "popularity": 90.55
+  },
+  {
+    "id": "garmin",
+    "name": "Garmin",
+    "logo": "/images/brands/garmin.png",
+    "sections": [
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Garmin is a recognized electronics brand.",
+    "popularity": 90.25
+  },
+  {
+    "id": "t-fal",
+    "name": "T-fal",
+    "logo": "/images/brands/t-fal.png",
+    "sections": [
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "T-fal is a recognized home-kitchen brand.",
+    "popularity": 89.95
+  },
+  {
+    "id": "levi-s",
+    "name": "Levi's",
+    "logo": "/images/brands/levi-s.png",
+    "sections": [
+      "fashion",
+      "deals"
+    ],
+    "country": "",
+    "description": "Levi's is a recognized fashion brand.",
+    "popularity": 89.9
+  },
+  {
+    "id": "coach",
+    "name": "Coach",
+    "logo": "/images/brands/coach.png",
+    "sections": [
+      "fashion",
+      "deals"
+    ],
+    "country": "",
+    "description": "Coach is a recognized fashion brand.",
+    "popularity": 89.7
+  },
+  {
+    "id": "homegoods",
+    "name": "HomeGoods",
+    "logo": "/images/brands/homegoods.png",
+    "sections": [
+      "home",
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "HomeGoods is a recognized home brand.",
+    "popularity": 89.6
+  },
+  {
+    "id": "zara",
+    "name": "Zara",
+    "logo": "/images/brands/zara.png",
+    "sections": [
+      "fashion",
+      "deals"
+    ],
+    "country": "",
+    "description": "Zara is a recognized fashion brand.",
+    "popularity": 89.6
+  },
+  {
+    "id": "ross",
+    "name": "Ross",
+    "logo": "/images/brands/ross.png",
+    "sections": [
+      "deals"
+    ],
+    "country": "",
+    "description": "Ross is a recognized retail and shopping brand.",
+    "popularity": 89.3
+  },
+  {
+    "id": "casper",
+    "name": "Casper",
+    "logo": "/images/brands/casper.png",
+    "sections": [
+      "home",
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "Casper is a recognized home brand.",
+    "popularity": 89.25
+  },
+  {
+    "id": "temu",
+    "name": "Temu",
+    "logo": "/images/brands/temu.png",
+    "sections": [
+      "deals"
+    ],
+    "country": "",
+    "description": "Temu is a recognized retail and shopping brand.",
+    "popularity": 89.15
+  },
+  {
+    "id": "ebay",
+    "name": "eBay",
+    "logo": "/images/brands/ebay.png",
+    "sections": [
+      "deals"
+    ],
+    "country": "",
+    "description": "eBay is a recognized retail and shopping brand.",
+    "popularity": 89.05
+  },
+  {
+    "id": "cerave",
+    "name": "CeraVe",
+    "logo": "/images/brands/cerave.png",
+    "sections": [
+      "beauty",
+      "deals"
+    ],
+    "country": "",
+    "description": "CeraVe is a recognized beauty and personal care brand.",
+    "popularity": 89
+  },
+  {
+    "id": "etsy",
+    "name": "Etsy",
+    "logo": "/images/brands/etsy.png",
+    "sections": [
+      "deals"
+    ],
+    "country": "",
+    "description": "Etsy is a recognized retail and shopping brand.",
+    "popularity": 89
+  },
+  {
+    "id": "marshall",
+    "name": "Marshall",
+    "logo": "/images/brands/marshall.png",
+    "sections": [
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Marshall is a recognized electronics brand.",
+    "popularity": 89
+  },
+  {
+    "id": "samsung",
+    "name": "Samsung",
+    "logo": "/images/brands/samsung.png",
+    "sections": [
+      "home",
+      "electronics",
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "Samsung is a recognized home brand.",
+    "popularity": 88.95
+  },
+  {
+    "id": "wish",
+    "name": "Wish",
+    "logo": "/images/brands/wish.png",
+    "sections": [
+      "deals"
+    ],
+    "country": "",
+    "description": "Wish is a recognized retail and shopping brand.",
+    "popularity": 88.8
+  },
+  {
+    "id": "bissell",
+    "name": "Bissell",
+    "logo": "/images/brands/bissell.png",
+    "sections": [
+      "home",
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "Bissell is a recognized home brand.",
+    "popularity": 88.75
+  },
+  {
+    "id": "hisense",
+    "name": "Hisense",
+    "logo": "/images/brands/hisense.png",
+    "sections": [
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Hisense is a recognized electronics brand.",
+    "popularity": 88.65
+  },
+  {
+    "id": "woot",
+    "name": "Woot",
+    "logo": "/images/brands/woot.png",
+    "sections": [
+      "deals"
+    ],
+    "country": "",
+    "description": "Woot is a recognized retail and shopping brand.",
+    "popularity": 88.65
+  },
+  {
+    "id": "philips",
+    "name": "Philips",
+    "logo": "/images/brands/philips.png",
+    "sections": [
+      "electronics",
+      "home-kitchen",
+      "beauty",
+      "deals"
+    ],
+    "country": "",
+    "description": "Philips is a recognized electronics brand.",
+    "popularity": 88.55
+  },
+  {
+    "id": "fossil",
+    "name": "Fossil",
+    "logo": "/images/brands/fossil.png",
+    "sections": [
+      "fashion",
+      "deals"
+    ],
+    "country": "",
+    "description": "Fossil is a recognized fashion brand.",
+    "popularity": 88.45
+  },
+  {
+    "id": "olay",
+    "name": "Olay",
+    "logo": "/images/brands/olay.png",
+    "sections": [
+      "beauty",
+      "deals"
+    ],
+    "country": "",
+    "description": "Olay is a recognized beauty and personal care brand.",
+    "popularity": 88.25
+  },
+  {
+    "id": "amazon",
+    "name": "Amazon",
+    "logo": "/images/brands/amazon.png",
+    "sections": [
+      "electronics",
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "Amazon is a recognized electronics brand.",
+    "popularity": 88.2
+  },
+  {
+    "id": "dove",
+    "name": "Dove",
+    "logo": "/images/brands/dove.png",
+    "sections": [
+      "beauty",
+      "deals"
+    ],
+    "country": "",
+    "description": "Dove is a recognized beauty and personal care brand.",
+    "popularity": 88.2
+  },
+  {
+    "id": "shein",
+    "name": "SHEIN",
+    "logo": "/images/brands/shein.png",
+    "sections": [
+      "deals"
+    ],
+    "country": "",
+    "description": "SHEIN is a recognized retail and shopping brand.",
+    "popularity": 88.2
+  },
+  {
+    "id": "columbia",
+    "name": "Columbia",
+    "logo": "/images/brands/columbia.png",
+    "sections": [
+      "fashion",
+      "deals"
+    ],
+    "country": "",
+    "description": "Columbia is a recognized fashion brand.",
+    "popularity": 88.1
+  },
+  {
+    "id": "sennheiser",
+    "name": "Sennheiser",
+    "logo": "/images/brands/sennheiser.png",
+    "sections": [
+      "gaming",
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Sennheiser is a recognized gaming brand.",
+    "popularity": 88.1
+  },
+  {
+    "id": "l-oreal",
+    "name": "L'Oréal",
+    "logo": "/images/brands/l-oreal.png",
+    "sections": [
+      "beauty",
+      "deals"
+    ],
+    "country": "",
+    "description": "L'Oréal is a recognized beauty and personal care brand.",
+    "popularity": 87.9
+  },
+  {
+    "id": "overstock",
+    "name": "Overstock",
+    "logo": "/images/brands/overstock.png",
+    "sections": [
+      "home",
+      "deals"
+    ],
+    "country": "",
+    "description": "Overstock is a recognized home brand.",
+    "popularity": 87.9
+  }
+]

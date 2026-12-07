@@ -1,0 +1,729 @@
+[
+  {
+    "id": "ikea",
+    "name": "IKEA",
+    "logo": "/images/brands/ikea.png",
+    "sections": [
+      "home",
+      "home-kitchen",
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "IKEA is a recognized home brand.",
+    "popularity": 95
+  },
+  {
+    "id": "ge",
+    "name": "GE",
+    "logo": "/images/brands/ge.png",
+    "sections": [
+      "home",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "GE is a recognized home brand.",
+    "popularity": 94
+  },
+  {
+    "id": "lg",
+    "name": "LG",
+    "logo": "/images/brands/lg.png",
+    "sections": [
+      "home",
+      "electronics",
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "LG is a recognized home brand.",
+    "popularity": 93.9
+  },
+  {
+    "id": "oxo",
+    "name": "OXO",
+    "logo": "/images/brands/oxo.png",
+    "sections": [
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "OXO is a recognized home-kitchen brand.",
+    "popularity": 92.75
+  },
+  {
+    "id": "target",
+    "name": "Target",
+    "logo": "/images/brands/target.png",
+    "sections": [
+      "home",
+      "home-kitchen",
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "Target is a recognized home brand.",
+    "popularity": 92.45
+  },
+  {
+    "id": "wayfair",
+    "name": "Wayfair",
+    "logo": "/images/brands/wayfair.png",
+    "sections": [
+      "home",
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "Wayfair is a recognized home brand.",
+    "popularity": 91.95
+  },
+  {
+    "id": "eufy",
+    "name": "Eufy",
+    "logo": "/images/brands/eufy.png",
+    "sections": [
+      "home",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Eufy is a recognized home brand.",
+    "popularity": 91.65
+  },
+  {
+    "id": "walmart",
+    "name": "Walmart",
+    "logo": "/images/brands/walmart.png",
+    "sections": [
+      "home",
+      "home-kitchen",
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "Walmart is a recognized home brand.",
+    "popularity": 91.4
+  },
+  {
+    "id": "smeg",
+    "name": "Smeg",
+    "logo": "/images/brands/smeg.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Smeg is a recognized home-kitchen brand.",
+    "popularity": 91.35
+  },
+  {
+    "id": "ninja",
+    "name": "Ninja",
+    "logo": "/images/brands/ninja.png",
+    "sections": [
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "Ninja is a recognized home-kitchen brand.",
+    "popularity": 91
+  },
+  {
+    "id": "west-elm",
+    "name": "West Elm",
+    "logo": "/images/brands/west-elm.png",
+    "sections": [
+      "home",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "West Elm is a recognized home brand.",
+    "popularity": 90.9
+  },
+  {
+    "id": "dyson",
+    "name": "Dyson",
+    "logo": "/images/brands/dyson.png",
+    "sections": [
+      "home",
+      "home-kitchen",
+      "beauty",
+      "deals"
+    ],
+    "country": "",
+    "description": "Dyson is a recognized home brand.",
+    "popularity": 90.85
+  },
+  {
+    "id": "shark",
+    "name": "Shark",
+    "logo": "/images/brands/shark.png",
+    "sections": [
+      "home",
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "Shark is a recognized home brand.",
+    "popularity": 90.8
+  },
+  {
+    "id": "ring",
+    "name": "Ring",
+    "logo": "/images/brands/ring.png",
+    "sections": [
+      "home",
+      "electronics",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Ring is a recognized home brand.",
+    "popularity": 90.75
+  },
+  {
+    "id": "nest",
+    "name": "Nest",
+    "logo": "/images/brands/nest.png",
+    "sections": [
+      "home",
+      "electronics",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Nest is a recognized home brand.",
+    "popularity": 90.7
+  },
+  {
+    "id": "bose",
+    "name": "Bose",
+    "logo": "/images/brands/bose.png",
+    "sections": [
+      "home",
+      "electronics",
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "Bose is a recognized home brand.",
+    "popularity": 90.55
+  },
+  {
+    "id": "sharp",
+    "name": "Sharp",
+    "logo": "/images/brands/sharp.png",
+    "sections": [
+      "electronics",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Sharp is a recognized electronics brand.",
+    "popularity": 90.5
+  },
+  {
+    "id": "bodum",
+    "name": "Bodum",
+    "logo": "/images/brands/bodum.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Bodum is a recognized home-kitchen brand.",
+    "popularity": 90.45
+  },
+  {
+    "id": "krups",
+    "name": "Krups",
+    "logo": "/images/brands/krups.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Krups is a recognized home-kitchen brand.",
+    "popularity": 90.4
+  },
+  {
+    "id": "pyrex",
+    "name": "Pyrex",
+    "logo": "/images/brands/pyrex.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Pyrex is a recognized home-kitchen brand.",
+    "popularity": 90.2
+  },
+  {
+    "id": "sealy",
+    "name": "Sealy",
+    "logo": "/images/brands/sealy.png",
+    "sections": [
+      "home",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Sealy is a recognized home brand.",
+    "popularity": 90
+  },
+  {
+    "id": "serta",
+    "name": "Serta",
+    "logo": "/images/brands/serta.png",
+    "sections": [
+      "home",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Serta is a recognized home brand.",
+    "popularity": 89.95
+  },
+  {
+    "id": "t-fal",
+    "name": "T-fal",
+    "logo": "/images/brands/t-fal.png",
+    "sections": [
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "T-fal is a recognized home-kitchen brand.",
+    "popularity": 89.95
+  },
+  {
+    "id": "lodge",
+    "name": "Lodge",
+    "logo": "/images/brands/lodge.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Lodge is a recognized home-kitchen brand.",
+    "popularity": 89.8
+  },
+  {
+    "id": "staub",
+    "name": "Staub",
+    "logo": "/images/brands/staub.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Staub is a recognized home-kitchen brand.",
+    "popularity": 89.75
+  },
+  {
+    "id": "hoover",
+    "name": "Hoover",
+    "logo": "/images/brands/hoover.png",
+    "sections": [
+      "home",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Hoover is a recognized home brand.",
+    "popularity": 89.7
+  },
+  {
+    "id": "homegoods",
+    "name": "HomeGoods",
+    "logo": "/images/brands/homegoods.png",
+    "sections": [
+      "home",
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "HomeGoods is a recognized home brand.",
+    "popularity": 89.6
+  },
+  {
+    "id": "irobot",
+    "name": "iRobot",
+    "logo": "/images/brands/irobot.png",
+    "sections": [
+      "home",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "iRobot is a recognized home brand.",
+    "popularity": 89.6
+  },
+  {
+    "id": "sonos",
+    "name": "Sonos",
+    "logo": "/images/brands/sonos.png",
+    "sections": [
+      "home",
+      "electronics",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Sonos is a recognized home brand.",
+    "popularity": 89.6
+  },
+  {
+    "id": "casper",
+    "name": "Casper",
+    "logo": "/images/brands/casper.png",
+    "sections": [
+      "home",
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "Casper is a recognized home brand.",
+    "popularity": 89.25
+  },
+  {
+    "id": "lenox",
+    "name": "Lenox",
+    "logo": "/images/brands/lenox.png",
+    "sections": [
+      "home",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Lenox is a recognized home brand.",
+    "popularity": 89.15
+  },
+  {
+    "id": "purple",
+    "name": "Purple",
+    "logo": "/images/brands/purple.png",
+    "sections": [
+      "home",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Purple is a recognized home brand.",
+    "popularity": 89.15
+  },
+  {
+    "id": "saatva",
+    "name": "Saatva",
+    "logo": "/images/brands/saatva.png",
+    "sections": [
+      "home",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Saatva is a recognized home brand.",
+    "popularity": 89.1
+  },
+  {
+    "id": "wolf",
+    "name": "Wolf",
+    "logo": "/images/brands/wolf.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Wolf is a recognized home-kitchen brand.",
+    "popularity": 89.05
+  },
+  {
+    "id": "samsung",
+    "name": "Samsung",
+    "logo": "/images/brands/samsung.png",
+    "sections": [
+      "home",
+      "electronics",
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "Samsung is a recognized home brand.",
+    "popularity": 88.95
+  },
+  {
+    "id": "cafe",
+    "name": "Café",
+    "logo": "/images/brands/cafe.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Café is a recognized home-kitchen brand.",
+    "popularity": 88.9
+  },
+  {
+    "id": "bosch",
+    "name": "Bosch",
+    "logo": "/images/brands/bosch.png",
+    "sections": [
+      "home",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Bosch is a recognized home brand.",
+    "popularity": 88.85
+  },
+  {
+    "id": "bissell",
+    "name": "Bissell",
+    "logo": "/images/brands/bissell.png",
+    "sections": [
+      "home",
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "Bissell is a recognized home brand.",
+    "popularity": 88.75
+  },
+  {
+    "id": "august",
+    "name": "August",
+    "logo": "/images/brands/august.png",
+    "sections": [
+      "home",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "August is a recognized home brand.",
+    "popularity": 88.65
+  },
+  {
+    "id": "ball",
+    "name": "Ball",
+    "logo": "/images/brands/ball.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Ball is a recognized home-kitchen brand.",
+    "popularity": 88.65
+  },
+  {
+    "id": "miele",
+    "name": "Miele",
+    "logo": "/images/brands/miele.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Miele is a recognized home-kitchen brand.",
+    "popularity": 88.65
+  },
+  {
+    "id": "parachute",
+    "name": "Parachute",
+    "logo": "/images/brands/parachute.png",
+    "sections": [
+      "home",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Parachute is a recognized home brand.",
+    "popularity": 88.55
+  },
+  {
+    "id": "philips",
+    "name": "Philips",
+    "logo": "/images/brands/philips.png",
+    "sections": [
+      "electronics",
+      "home-kitchen",
+      "beauty",
+      "deals"
+    ],
+    "country": "",
+    "description": "Philips is a recognized electronics brand.",
+    "popularity": 88.55
+  },
+  {
+    "id": "mikasa",
+    "name": "Mikasa",
+    "logo": "/images/brands/mikasa.png",
+    "sections": [
+      "home",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Mikasa is a recognized home brand.",
+    "popularity": 88.2
+  },
+  {
+    "id": "corelle",
+    "name": "Corelle",
+    "logo": "/images/brands/corelle.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Corelle is a recognized home-kitchen brand.",
+    "popularity": 88.1
+  },
+  {
+    "id": "makita",
+    "name": "Makita",
+    "logo": "/images/brands/makita.png",
+    "sections": [
+      "home",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Makita is a recognized home brand.",
+    "popularity": 87.9
+  },
+  {
+    "id": "dewalt",
+    "name": "DeWalt",
+    "logo": "/images/brands/dewalt.png",
+    "sections": [
+      "home",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "DeWalt is a recognized home brand.",
+    "popularity": 87.8
+  },
+  {
+    "id": "scanpan",
+    "name": "Scanpan",
+    "logo": "/images/brands/scanpan.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Scanpan is a recognized home-kitchen brand.",
+    "popularity": 87.7
+  },
+  {
+    "id": "caraway",
+    "name": "Caraway",
+    "logo": "/images/brands/caraway.png",
+    "sections": [
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "Caraway is a recognized home-kitchen brand.",
+    "popularity": 87.6
+  },
+  {
+    "id": "breville",
+    "name": "Breville",
+    "logo": "/images/brands/breville.png",
+    "sections": [
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "Breville is a recognized home-kitchen brand.",
+    "popularity": 87.55
+  },
+  {
+    "id": "hexclad",
+    "name": "HexClad",
+    "logo": "/images/brands/hexclad.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "HexClad is a recognized home-kitchen brand.",
+    "popularity": 87.55
+  },
+  {
+    "id": "roborock",
+    "name": "Roborock",
+    "logo": "/images/brands/roborock.png",
+    "sections": [
+      "home",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Roborock is a recognized home brand.",
+    "popularity": 87.55
+  },
+  {
+    "id": "brooklinen",
+    "name": "Brooklinen",
+    "logo": "/images/brands/brooklinen.png",
+    "sections": [
+      "home",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Brooklinen is a recognized home brand.",
+    "popularity": 87.5
+  },
+  {
+    "id": "panasonic",
+    "name": "Panasonic",
+    "logo": "/images/brands/panasonic.png",
+    "sections": [
+      "electronics",
+      "home-kitchen",
+      "beauty"
+    ],
+    "country": "",
+    "description": "Panasonic is a recognized electronics brand.",
+    "popularity": 87.45
+  },
+  {
+    "id": "wusthof",
+    "name": "Wüsthof",
+    "logo": "/images/brands/wusthof.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Wüsthof is a recognized home-kitchen brand.",
+    "popularity": 87.45
+  },
+  {
+    "id": "made-in",
+    "name": "Made In",
+    "logo": "/images/brands/made-in.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Made In is a recognized home-kitchen brand.",
+    "popularity": 87.3
+  },
+  {
+    "id": "maytag",
+    "name": "Maytag",
+    "logo": "/images/brands/maytag.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Maytag is a recognized home-kitchen brand.",
+    "popularity": 87.25
+  },
+  {
+    "id": "viking",
+    "name": "Viking",
+    "logo": "/images/brands/viking.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Viking is a recognized home-kitchen brand.",
+    "popularity": 87
+  },
+  {
+    "id": "all-clad",
+    "name": "All-Clad",
+    "logo": "/images/brands/all-clad.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "All-Clad is a recognized home-kitchen brand.",
+    "popularity": 86.85
+  },
+  {
+    "id": "crate-barrel",
+    "name": "Crate & Barrel",
+    "logo": "/images/brands/crate-barrel.png",
+    "sections": [
+      "home",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Crate & Barrel is a recognized home brand.",
+    "popularity": 86.85
+  }
+]

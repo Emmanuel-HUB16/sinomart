@@ -1,0 +1,684 @@
+[
+  {
+    "id": "ikea",
+    "name": "IKEA",
+    "logo": "/images/brands/ikea.png",
+    "sections": [
+      "home",
+      "home-kitchen",
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "IKEA is a recognized home brand.",
+    "popularity": 95
+  },
+  {
+    "id": "target",
+    "name": "Target",
+    "logo": "/images/brands/target.png",
+    "sections": [
+      "home",
+      "home-kitchen",
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "Target is a recognized home brand.",
+    "popularity": 92.45
+  },
+  {
+    "id": "nintendo",
+    "name": "Nintendo",
+    "logo": "/images/brands/nintendo.png",
+    "sections": [
+      "gaming",
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "Nintendo is a recognized gaming brand.",
+    "popularity": 91.9
+  },
+  {
+    "id": "walmart",
+    "name": "Walmart",
+    "logo": "/images/brands/walmart.png",
+    "sections": [
+      "home",
+      "home-kitchen",
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "Walmart is a recognized home brand.",
+    "popularity": 91.4
+  },
+  {
+    "id": "dc",
+    "name": "DC",
+    "logo": "/images/brands/dc.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "DC is a recognized children's and family brand.",
+    "popularity": 90.35
+  },
+  {
+    "id": "national-geographic-kids",
+    "name": "National Geographic Kids",
+    "logo": "/images/brands/national-geographic-kids.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "National Geographic Kids is a recognized children's and family brand.",
+    "popularity": 90.15
+  },
+  {
+    "id": "amazon",
+    "name": "Amazon",
+    "logo": "/images/brands/amazon.png",
+    "sections": [
+      "electronics",
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "Amazon is a recognized electronics brand.",
+    "popularity": 88.2
+  },
+  {
+    "id": "brio",
+    "name": "Brio",
+    "logo": "/images/brands/brio.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Brio is a recognized children's and family brand.",
+    "popularity": 87.95
+  },
+  {
+    "id": "hape",
+    "name": "Hape",
+    "logo": "/images/brands/hape.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Hape is a recognized children's and family brand.",
+    "popularity": 87.9
+  },
+  {
+    "id": "costco",
+    "name": "Costco",
+    "logo": "/images/brands/costco.png",
+    "sections": [
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "Costco is a recognized retail and shopping brand.",
+    "popularity": 87.85
+  },
+  {
+    "id": "uno",
+    "name": "UNO",
+    "logo": "/images/brands/uno.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "UNO is a recognized children's and family brand.",
+    "popularity": 87.8
+  },
+  {
+    "id": "osmo",
+    "name": "Osmo",
+    "logo": "/images/brands/osmo.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Osmo is a recognized children's and family brand.",
+    "popularity": 87.4
+  },
+  {
+    "id": "step2",
+    "name": "Step2",
+    "logo": "/images/brands/step2.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Step2 is a recognized children's and family brand.",
+    "popularity": 86.75
+  },
+  {
+    "id": "barbie",
+    "name": "Barbie",
+    "logo": "/images/brands/barbie.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Barbie is a recognized children's and family brand.",
+    "popularity": 86.55
+  },
+  {
+    "id": "janod",
+    "name": "Janod",
+    "logo": "/images/brands/janod.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Janod is a recognized children's and family brand.",
+    "popularity": 86.55
+  },
+  {
+    "id": "disney",
+    "name": "Disney",
+    "logo": "/images/brands/disney.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Disney is a recognized children's and family brand.",
+    "popularity": 86.45
+  },
+  {
+    "id": "marvel",
+    "name": "Marvel",
+    "logo": "/images/brands/marvel.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Marvel is a recognized children's and family brand.",
+    "popularity": 86.4
+  },
+  {
+    "id": "ty",
+    "name": "Ty",
+    "logo": "/images/brands/ty.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Ty is a recognized children's and family brand.",
+    "popularity": 86.35
+  },
+  {
+    "id": "bandai",
+    "name": "Bandai",
+    "logo": "/images/brands/bandai.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Bandai is a recognized children's and family brand.",
+    "popularity": 86.2
+  },
+  {
+    "id": "lego",
+    "name": "Lego",
+    "logo": "/images/brands/lego.png",
+    "sections": [
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "Lego is a recognized retail and shopping brand.",
+    "popularity": 86.15
+  },
+  {
+    "id": "nerf",
+    "name": "Nerf",
+    "logo": "/images/brands/nerf.png",
+    "sections": [
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "Nerf is a recognized retail and shopping brand.",
+    "popularity": 85.7
+  },
+  {
+    "id": "jenga",
+    "name": "Jenga",
+    "logo": "/images/brands/jenga.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Jenga is a recognized children's and family brand.",
+    "popularity": 85.65
+  },
+  {
+    "id": "pokemon",
+    "name": "Pokémon",
+    "logo": "/images/brands/pokemon.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Pokémon is a recognized children's and family brand.",
+    "popularity": 85.3
+  },
+  {
+    "id": "tonies",
+    "name": "Tonies",
+    "logo": "/images/brands/tonies.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Tonies is a recognized children's and family brand.",
+    "popularity": 85.3
+  },
+  {
+    "id": "nuna",
+    "name": "Nuna",
+    "logo": "/images/brands/nuna.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Nuna is a recognized children's and family brand.",
+    "popularity": 85.2
+  },
+  {
+    "id": "bandai-namco",
+    "name": "Bandai Namco",
+    "logo": "/images/brands/bandai-namco.png",
+    "sections": [
+      "gaming",
+      "kids"
+    ],
+    "country": "",
+    "description": "Bandai Namco is a recognized gaming brand.",
+    "popularity": 84.9
+  },
+  {
+    "id": "bluey",
+    "name": "Bluey",
+    "logo": "/images/brands/bluey.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Bluey is a recognized children's and family brand.",
+    "popularity": 84.85
+  },
+  {
+    "id": "vtech",
+    "name": "VTech",
+    "logo": "/images/brands/vtech.png",
+    "sections": [
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "VTech is a recognized retail and shopping brand.",
+    "popularity": 84.8
+  },
+  {
+    "id": "nuby",
+    "name": "Nuby",
+    "logo": "/images/brands/nuby.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Nuby is a recognized children's and family brand.",
+    "popularity": 84.6
+  },
+  {
+    "id": "graco",
+    "name": "Graco",
+    "logo": "/images/brands/graco.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Graco is a recognized children's and family brand.",
+    "popularity": 84.4
+  },
+  {
+    "id": "gund",
+    "name": "GUND",
+    "logo": "/images/brands/gund.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "GUND is a recognized children's and family brand.",
+    "popularity": 84.4
+  },
+  {
+    "id": "doona",
+    "name": "Doona",
+    "logo": "/images/brands/doona.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Doona is a recognized children's and family brand.",
+    "popularity": 84.25
+  },
+  {
+    "id": "mattel",
+    "name": "Mattel",
+    "logo": "/images/brands/mattel.png",
+    "sections": [
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "Mattel is a recognized retail and shopping brand.",
+    "popularity": 84.05
+  },
+  {
+    "id": "hasbro",
+    "name": "Hasbro",
+    "logo": "/images/brands/hasbro.png",
+    "sections": [
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "Hasbro is a recognized retail and shopping brand.",
+    "popularity": 84
+  },
+  {
+    "id": "schleich",
+    "name": "Schleich",
+    "logo": "/images/brands/schleich.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Schleich is a recognized children's and family brand.",
+    "popularity": 84
+  },
+  {
+    "id": "cranium",
+    "name": "Cranium",
+    "logo": "/images/brands/cranium.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Cranium is a recognized children's and family brand.",
+    "popularity": 83.9
+  },
+  {
+    "id": "cybex",
+    "name": "Cybex",
+    "logo": "/images/brands/cybex.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Cybex is a recognized children's and family brand.",
+    "popularity": 83.9
+  },
+  {
+    "id": "kidkraft",
+    "name": "KidKraft",
+    "logo": "/images/brands/kidkraft.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "KidKraft is a recognized children's and family brand.",
+    "popularity": 83.8
+  },
+  {
+    "id": "rubik-s",
+    "name": "Rubik's",
+    "logo": "/images/brands/rubik-s.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Rubik's is a recognized children's and family brand.",
+    "popularity": 83.6
+  },
+  {
+    "id": "plantoys",
+    "name": "PlanToys",
+    "logo": "/images/brands/plantoys.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "PlanToys is a recognized children's and family brand.",
+    "popularity": 83.5
+  },
+  {
+    "id": "lovevery",
+    "name": "Lovevery",
+    "logo": "/images/brands/lovevery.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Lovevery is a recognized children's and family brand.",
+    "popularity": 83.45
+  },
+  {
+    "id": "stokke",
+    "name": "Stokke",
+    "logo": "/images/brands/stokke.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Stokke is a recognized children's and family brand.",
+    "popularity": 83.45
+  },
+  {
+    "id": "vulli",
+    "name": "Vulli",
+    "logo": "/images/brands/vulli.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Vulli is a recognized children's and family brand.",
+    "popularity": 83.45
+  },
+  {
+    "id": "ninjago",
+    "name": "Ninjago",
+    "logo": "/images/brands/ninjago.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Ninjago is a recognized children's and family brand.",
+    "popularity": 83.4
+  },
+  {
+    "id": "britax",
+    "name": "Britax",
+    "logo": "/images/brands/britax.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Britax is a recognized children's and family brand.",
+    "popularity": 83.35
+  },
+  {
+    "id": "leapfrog",
+    "name": "LeapFrog",
+    "logo": "/images/brands/leapfrog.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "LeapFrog is a recognized children's and family brand.",
+    "popularity": 83.35
+  },
+  {
+    "id": "chicco",
+    "name": "Chicco",
+    "logo": "/images/brands/chicco.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Chicco is a recognized children's and family brand.",
+    "popularity": 83.3
+  },
+  {
+    "id": "funko",
+    "name": "Funko",
+    "logo": "/images/brands/funko.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Funko is a recognized children's and family brand.",
+    "popularity": 83.2
+  },
+  {
+    "id": "thinkfun",
+    "name": "ThinkFun",
+    "logo": "/images/brands/thinkfun.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "ThinkFun is a recognized children's and family brand.",
+    "popularity": 83.05
+  },
+  {
+    "id": "crayola",
+    "name": "Crayola",
+    "logo": "/images/brands/crayola.png",
+    "sections": [
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "Crayola is a recognized retail and shopping brand.",
+    "popularity": 82.85
+  },
+  {
+    "id": "monopoly",
+    "name": "Monopoly",
+    "logo": "/images/brands/monopoly.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Monopoly is a recognized children's and family brand.",
+    "popularity": 82.75
+  },
+  {
+    "id": "slinky-s",
+    "name": "Slinky's",
+    "logo": "/images/brands/slinky-s.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Slinky's is a recognized children's and family brand.",
+    "popularity": 82.55
+  },
+  {
+    "id": "hot-wheels",
+    "name": "Hot Wheels",
+    "logo": "/images/brands/hot-wheels.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Hot Wheels is a recognized children's and family brand.",
+    "popularity": 82.5
+  },
+  {
+    "id": "lamaze",
+    "name": "Lamaze",
+    "logo": "/images/brands/lamaze.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Lamaze is a recognized children's and family brand.",
+    "popularity": 82.5
+  },
+  {
+    "id": "bugaboo",
+    "name": "Bugaboo",
+    "logo": "/images/brands/bugaboo.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Bugaboo is a recognized children's and family brand.",
+    "popularity": 82.1
+  },
+  {
+    "id": "evenflo",
+    "name": "Evenflo",
+    "logo": "/images/brands/evenflo.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Evenflo is a recognized children's and family brand.",
+    "popularity": 81.85
+  },
+  {
+    "id": "play-doh",
+    "name": "Play-Doh",
+    "logo": "/images/brands/play-doh.png",
+    "sections": [
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "Play-Doh is a recognized retail and shopping brand.",
+    "popularity": 81.75
+  },
+  {
+    "id": "green-toys",
+    "name": "Green Toys",
+    "logo": "/images/brands/green-toys.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Green Toys is a recognized children's and family brand.",
+    "popularity": 81.6
+  },
+  {
+    "id": "skip-hop",
+    "name": "Skip Hop",
+    "logo": "/images/brands/skip-hop.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Skip Hop is a recognized children's and family brand.",
+    "popularity": 81.55
+  },
+  {
+    "id": "minecraft",
+    "name": "Minecraft",
+    "logo": "/images/brands/minecraft.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Minecraft is a recognized children's and family brand.",
+    "popularity": 81.35
+  }
+]

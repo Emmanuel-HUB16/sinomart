@@ -1,0 +1,708 @@
+[
+  {
+    "id": "msi",
+    "name": "MSI",
+    "logo": "/images/brands/msi.png",
+    "sections": [
+      "gaming",
+      "electronics"
+    ],
+    "country": "",
+    "description": "MSI is a recognized gaming brand.",
+    "popularity": 96.45
+  },
+  {
+    "id": "amd",
+    "name": "AMD",
+    "logo": "/images/brands/amd.png",
+    "sections": [
+      "gaming",
+      "electronics"
+    ],
+    "country": "",
+    "description": "AMD is a recognized gaming brand.",
+    "popularity": 96.35
+  },
+  {
+    "id": "sony",
+    "name": "Sony",
+    "logo": "/images/brands/sony.png",
+    "sections": [
+      "gaming",
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Sony is a recognized gaming brand.",
+    "popularity": 96
+  },
+  {
+    "id": "hp",
+    "name": "HP",
+    "logo": "/images/brands/hp.png",
+    "sections": [
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "HP is a recognized electronics brand.",
+    "popularity": 95.65
+  },
+  {
+    "id": "asus",
+    "name": "ASUS",
+    "logo": "/images/brands/asus.png",
+    "sections": [
+      "gaming",
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "ASUS is a recognized gaming brand.",
+    "popularity": 95.6
+  },
+  {
+    "id": "acer",
+    "name": "Acer",
+    "logo": "/images/brands/acer.png",
+    "sections": [
+      "gaming",
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Acer is a recognized gaming brand.",
+    "popularity": 95.55
+  },
+  {
+    "id": "jbl",
+    "name": "JBL",
+    "logo": "/images/brands/jbl.png",
+    "sections": [
+      "gaming",
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "JBL is a recognized gaming brand.",
+    "popularity": 95
+  },
+  {
+    "id": "razer",
+    "name": "Razer",
+    "logo": "/images/brands/razer.png",
+    "sections": [
+      "gaming",
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Razer is a recognized gaming brand.",
+    "popularity": 94.85
+  },
+  {
+    "id": "aoc",
+    "name": "AOC",
+    "logo": "/images/brands/aoc.png",
+    "sections": [
+      "gaming",
+      "electronics"
+    ],
+    "country": "",
+    "description": "AOC is a recognized gaming brand.",
+    "popularity": 94.6
+  },
+  {
+    "id": "benq",
+    "name": "BenQ",
+    "logo": "/images/brands/benq.png",
+    "sections": [
+      "gaming",
+      "electronics"
+    ],
+    "country": "",
+    "description": "BenQ is a recognized gaming brand.",
+    "popularity": 94.45
+  },
+  {
+    "id": "intel",
+    "name": "Intel",
+    "logo": "/images/brands/intel.png",
+    "sections": [
+      "gaming",
+      "electronics"
+    ],
+    "country": "",
+    "description": "Intel is a recognized gaming brand.",
+    "popularity": 94.3
+  },
+  {
+    "id": "lg",
+    "name": "LG",
+    "logo": "/images/brands/lg.png",
+    "sections": [
+      "home",
+      "electronics",
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "LG is a recognized home brand.",
+    "popularity": 93.9
+  },
+  {
+    "id": "dell",
+    "name": "Dell",
+    "logo": "/images/brands/dell.png",
+    "sections": [
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Dell is a recognized electronics brand.",
+    "popularity": 93.7
+  },
+  {
+    "id": "dji",
+    "name": "DJI",
+    "logo": "/images/brands/dji.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "DJI is a recognized electronics brand.",
+    "popularity": 93.5
+  },
+  {
+    "id": "nvidia",
+    "name": "NVIDIA",
+    "logo": "/images/brands/nvidia.png",
+    "sections": [
+      "gaming",
+      "electronics"
+    ],
+    "country": "",
+    "description": "NVIDIA is a recognized gaming brand.",
+    "popularity": 93.25
+  },
+  {
+    "id": "apple",
+    "name": "Apple",
+    "logo": "/images/brands/apple.png",
+    "sections": [
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Apple is a recognized electronics brand.",
+    "popularity": 93
+  },
+  {
+    "id": "poly",
+    "name": "Poly",
+    "logo": "/images/brands/poly.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Poly is a recognized electronics brand.",
+    "popularity": 92.85
+  },
+  {
+    "id": "corsair",
+    "name": "Corsair",
+    "logo": "/images/brands/corsair.png",
+    "sections": [
+      "gaming",
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Corsair is a recognized gaming brand.",
+    "popularity": 92.7
+  },
+  {
+    "id": "tcl",
+    "name": "TCL",
+    "logo": "/images/brands/tcl.png",
+    "sections": [
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "TCL is a recognized electronics brand.",
+    "popularity": 92.7
+  },
+  {
+    "id": "anker",
+    "name": "Anker",
+    "logo": "/images/brands/anker.png",
+    "sections": [
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Anker is a recognized electronics brand.",
+    "popularity": 92.25
+  },
+  {
+    "id": "kef",
+    "name": "KEF",
+    "logo": "/images/brands/kef.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "KEF is a recognized electronics brand.",
+    "popularity": 92.05
+  },
+  {
+    "id": "beats",
+    "name": "Beats",
+    "logo": "/images/brands/beats.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Beats is a recognized electronics brand.",
+    "popularity": 91.95
+  },
+  {
+    "id": "akg",
+    "name": "AKG",
+    "logo": "/images/brands/akg.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "AKG is a recognized electronics brand.",
+    "popularity": 91.9
+  },
+  {
+    "id": "jabra",
+    "name": "Jabra",
+    "logo": "/images/brands/jabra.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Jabra is a recognized electronics brand.",
+    "popularity": 91.9
+  },
+  {
+    "id": "oppo",
+    "name": "OPPO",
+    "logo": "/images/brands/oppo.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "OPPO is a recognized electronics brand.",
+    "popularity": 91.85
+  },
+  {
+    "id": "google",
+    "name": "Google",
+    "logo": "/images/brands/google.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Google is a recognized electronics brand.",
+    "popularity": 91.8
+  },
+  {
+    "id": "logitech",
+    "name": "Logitech",
+    "logo": "/images/brands/logitech.png",
+    "sections": [
+      "gaming",
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Logitech is a recognized gaming brand.",
+    "popularity": 91.8
+  },
+  {
+    "id": "shure",
+    "name": "Shure",
+    "logo": "/images/brands/shure.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Shure is a recognized electronics brand.",
+    "popularity": 91.8
+  },
+  {
+    "id": "vivo",
+    "name": "vivo",
+    "logo": "/images/brands/vivo.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "vivo is a recognized electronics brand.",
+    "popularity": 91.8
+  },
+  {
+    "id": "canon",
+    "name": "Canon",
+    "logo": "/images/brands/canon.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Canon is a recognized electronics brand.",
+    "popularity": 91.75
+  },
+  {
+    "id": "nikon",
+    "name": "Nikon",
+    "logo": "/images/brands/nikon.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Nikon is a recognized electronics brand.",
+    "popularity": 91.7
+  },
+  {
+    "id": "lenovo",
+    "name": "Lenovo",
+    "logo": "/images/brands/lenovo.png",
+    "sections": [
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Lenovo is a recognized electronics brand.",
+    "popularity": 91.6
+  },
+  {
+    "id": "gopro",
+    "name": "GoPro",
+    "logo": "/images/brands/gopro.png",
+    "sections": [
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "GoPro is a recognized electronics brand.",
+    "popularity": 91.55
+  },
+  {
+    "id": "leica",
+    "name": "Leica",
+    "logo": "/images/brands/leica.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Leica is a recognized electronics brand.",
+    "popularity": 91.35
+  },
+  {
+    "id": "belkin",
+    "name": "Belkin",
+    "logo": "/images/brands/belkin.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Belkin is a recognized electronics brand.",
+    "popularity": 91.2
+  },
+  {
+    "id": "gigabyte",
+    "name": "GIGABYTE",
+    "logo": "/images/brands/gigabyte.png",
+    "sections": [
+      "gaming",
+      "electronics"
+    ],
+    "country": "",
+    "description": "GIGABYTE is a recognized gaming brand.",
+    "popularity": 91.15
+  },
+  {
+    "id": "dali",
+    "name": "Dali",
+    "logo": "/images/brands/dali.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Dali is a recognized electronics brand.",
+    "popularity": 91.1
+  },
+  {
+    "id": "microsoft",
+    "name": "Microsoft",
+    "logo": "/images/brands/microsoft.png",
+    "sections": [
+      "gaming",
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Microsoft is a recognized gaming brand.",
+    "popularity": 90.95
+  },
+  {
+    "id": "nokia",
+    "name": "Nokia",
+    "logo": "/images/brands/nokia.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Nokia is a recognized electronics brand.",
+    "popularity": 90.95
+  },
+  {
+    "id": "ring",
+    "name": "Ring",
+    "logo": "/images/brands/ring.png",
+    "sections": [
+      "home",
+      "electronics",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Ring is a recognized home brand.",
+    "popularity": 90.75
+  },
+  {
+    "id": "nest",
+    "name": "Nest",
+    "logo": "/images/brands/nest.png",
+    "sections": [
+      "home",
+      "electronics",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Nest is a recognized home brand.",
+    "popularity": 90.7
+  },
+  {
+    "id": "vizio",
+    "name": "Vizio",
+    "logo": "/images/brands/vizio.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Vizio is a recognized electronics brand.",
+    "popularity": 90.6
+  },
+  {
+    "id": "bose",
+    "name": "Bose",
+    "logo": "/images/brands/bose.png",
+    "sections": [
+      "home",
+      "electronics",
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "Bose is a recognized home brand.",
+    "popularity": 90.55
+  },
+  {
+    "id": "alienware",
+    "name": "Alienware",
+    "logo": "/images/brands/alienware.png",
+    "sections": [
+      "gaming",
+      "electronics"
+    ],
+    "country": "",
+    "description": "Alienware is a recognized gaming brand.",
+    "popularity": 90.5
+  },
+  {
+    "id": "sharp",
+    "name": "Sharp",
+    "logo": "/images/brands/sharp.png",
+    "sections": [
+      "electronics",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Sharp is a recognized electronics brand.",
+    "popularity": 90.5
+  },
+  {
+    "id": "denon",
+    "name": "Denon",
+    "logo": "/images/brands/denon.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Denon is a recognized electronics brand.",
+    "popularity": 90.25
+  },
+  {
+    "id": "garmin",
+    "name": "Garmin",
+    "logo": "/images/brands/garmin.png",
+    "sections": [
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Garmin is a recognized electronics brand.",
+    "popularity": 90.25
+  },
+  {
+    "id": "fitbit",
+    "name": "Fitbit",
+    "logo": "/images/brands/fitbit.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Fitbit is a recognized electronics brand.",
+    "popularity": 90.2
+  },
+  {
+    "id": "onkyo",
+    "name": "Onkyo",
+    "logo": "/images/brands/onkyo.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Onkyo is a recognized electronics brand.",
+    "popularity": 90.2
+  },
+  {
+    "id": "huawei",
+    "name": "Huawei",
+    "logo": "/images/brands/huawei.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Huawei is a recognized electronics brand.",
+    "popularity": 90.15
+  },
+  {
+    "id": "xiaomi",
+    "name": "Xiaomi",
+    "logo": "/images/brands/xiaomi.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Xiaomi is a recognized electronics brand.",
+    "popularity": 90.1
+  },
+  {
+    "id": "echo",
+    "name": "Echo",
+    "logo": "/images/brands/echo.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Echo is a recognized electronics brand.",
+    "popularity": 90.05
+  },
+  {
+    "id": "arlo",
+    "name": "Arlo",
+    "logo": "/images/brands/arlo.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Arlo is a recognized electronics brand.",
+    "popularity": 89.9
+  },
+  {
+    "id": "focal",
+    "name": "Focal",
+    "logo": "/images/brands/focal.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Focal is a recognized electronics brand.",
+    "popularity": 89.85
+  },
+  {
+    "id": "realme",
+    "name": "realme",
+    "logo": "/images/brands/realme.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "realme is a recognized electronics brand.",
+    "popularity": 89.75
+  },
+  {
+    "id": "epson",
+    "name": "Epson",
+    "logo": "/images/brands/epson.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Epson is a recognized electronics brand.",
+    "popularity": 89.7
+  },
+  {
+    "id": "sonos",
+    "name": "Sonos",
+    "logo": "/images/brands/sonos.png",
+    "sections": [
+      "home",
+      "electronics",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Sonos is a recognized home brand.",
+    "popularity": 89.6
+  },
+  {
+    "id": "olympus",
+    "name": "Olympus",
+    "logo": "/images/brands/olympus.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Olympus is a recognized electronics brand.",
+    "popularity": 89.4
+  },
+  {
+    "id": "viewsonic",
+    "name": "ViewSonic",
+    "logo": "/images/brands/viewsonic.png",
+    "sections": [
+      "gaming",
+      "electronics"
+    ],
+    "country": "",
+    "description": "ViewSonic is a recognized gaming brand.",
+    "popularity": 89.4
+  },
+  {
+    "id": "yamaha",
+    "name": "Yamaha",
+    "logo": "/images/brands/yamaha.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Yamaha is a recognized electronics brand.",
+    "popularity": 89.15
+  }
+]

@@ -1,0 +1,680 @@
+[
+  {
+    "id": "anastasia-beverly-hills",
+    "name": "Anastasia Beverly Hills",
+    "logo": "/images/brands/anastasia-beverly-hills.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Anastasia Beverly Hills is a recognized beauty and personal care brand.",
+    "popularity": 93.5
+  },
+  {
+    "id": "mac",
+    "name": "MAC",
+    "logo": "/images/brands/mac.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "MAC is a recognized beauty and personal care brand.",
+    "popularity": 91.1
+  },
+  {
+    "id": "dior",
+    "name": "Dior",
+    "logo": "/images/brands/dior.png",
+    "sections": [
+      "fashion",
+      "beauty"
+    ],
+    "country": "",
+    "description": "Dior is a recognized fashion brand.",
+    "popularity": 90.9
+  },
+  {
+    "id": "dyson",
+    "name": "Dyson",
+    "logo": "/images/brands/dyson.png",
+    "sections": [
+      "home",
+      "home-kitchen",
+      "beauty",
+      "deals"
+    ],
+    "country": "",
+    "description": "Dyson is a recognized home brand.",
+    "popularity": 90.85
+  },
+  {
+    "id": "nyx-professional-makeup",
+    "name": "NYX Professional Makeup",
+    "logo": "/images/brands/nyx-professional-makeup.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "NYX Professional Makeup is a recognized beauty and personal care brand.",
+    "popularity": 90.75
+  },
+  {
+    "id": "nars",
+    "name": "NARS",
+    "logo": "/images/brands/nars.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "NARS is a recognized beauty and personal care brand.",
+    "popularity": 90.05
+  },
+  {
+    "id": "vichy",
+    "name": "Vichy",
+    "logo": "/images/brands/vichy.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Vichy is a recognized beauty and personal care brand.",
+    "popularity": 89.55
+  },
+  {
+    "id": "nivea",
+    "name": "NIVEA",
+    "logo": "/images/brands/nivea.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "NIVEA is a recognized beauty and personal care brand.",
+    "popularity": 89.45
+  },
+  {
+    "id": "cerave",
+    "name": "CeraVe",
+    "logo": "/images/brands/cerave.png",
+    "sections": [
+      "beauty",
+      "deals"
+    ],
+    "country": "",
+    "description": "CeraVe is a recognized beauty and personal care brand.",
+    "popularity": 89
+  },
+  {
+    "id": "chanel",
+    "name": "Chanel",
+    "logo": "/images/brands/chanel.png",
+    "sections": [
+      "fashion",
+      "beauty"
+    ],
+    "country": "",
+    "description": "Chanel is a recognized fashion brand.",
+    "popularity": 88.8
+  },
+  {
+    "id": "philips",
+    "name": "Philips",
+    "logo": "/images/brands/philips.png",
+    "sections": [
+      "electronics",
+      "home-kitchen",
+      "beauty",
+      "deals"
+    ],
+    "country": "",
+    "description": "Philips is a recognized electronics brand.",
+    "popularity": 88.55
+  },
+  {
+    "id": "tarte",
+    "name": "Tarte",
+    "logo": "/images/brands/tarte.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Tarte is a recognized beauty and personal care brand.",
+    "popularity": 88.55
+  },
+  {
+    "id": "aveeno",
+    "name": "Aveeno",
+    "logo": "/images/brands/aveeno.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Aveeno is a recognized beauty and personal care brand.",
+    "popularity": 88.5
+  },
+  {
+    "id": "olay",
+    "name": "Olay",
+    "logo": "/images/brands/olay.png",
+    "sections": [
+      "beauty",
+      "deals"
+    ],
+    "country": "",
+    "description": "Olay is a recognized beauty and personal care brand.",
+    "popularity": 88.25
+  },
+  {
+    "id": "dove",
+    "name": "Dove",
+    "logo": "/images/brands/dove.png",
+    "sections": [
+      "beauty",
+      "deals"
+    ],
+    "country": "",
+    "description": "Dove is a recognized beauty and personal care brand.",
+    "popularity": 88.2
+  },
+  {
+    "id": "sk-ii",
+    "name": "SK-II",
+    "logo": "/images/brands/sk-ii.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "SK-II is a recognized beauty and personal care brand.",
+    "popularity": 88.05
+  },
+  {
+    "id": "fresh",
+    "name": "Fresh",
+    "logo": "/images/brands/fresh.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Fresh is a recognized beauty and personal care brand.",
+    "popularity": 88
+  },
+  {
+    "id": "l-oreal",
+    "name": "L'Oréal",
+    "logo": "/images/brands/l-oreal.png",
+    "sections": [
+      "beauty",
+      "deals"
+    ],
+    "country": "",
+    "description": "L'Oréal is a recognized beauty and personal care brand.",
+    "popularity": 87.9
+  },
+  {
+    "id": "cosrx",
+    "name": "COSRX",
+    "logo": "/images/brands/cosrx.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "COSRX is a recognized beauty and personal care brand.",
+    "popularity": 87.75
+  },
+  {
+    "id": "eucerin",
+    "name": "Eucerin",
+    "logo": "/images/brands/eucerin.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Eucerin is a recognized beauty and personal care brand.",
+    "popularity": 87.65
+  },
+  {
+    "id": "opi",
+    "name": "OPI",
+    "logo": "/images/brands/opi.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "OPI is a recognized beauty and personal care brand.",
+    "popularity": 87.6
+  },
+  {
+    "id": "belif",
+    "name": "Belif",
+    "logo": "/images/brands/belif.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Belif is a recognized beauty and personal care brand.",
+    "popularity": 87.55
+  },
+  {
+    "id": "cnd",
+    "name": "CND",
+    "logo": "/images/brands/cnd.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "CND is a recognized beauty and personal care brand.",
+    "popularity": 87.5
+  },
+  {
+    "id": "panasonic",
+    "name": "Panasonic",
+    "logo": "/images/brands/panasonic.png",
+    "sections": [
+      "electronics",
+      "home-kitchen",
+      "beauty"
+    ],
+    "country": "",
+    "description": "Panasonic is a recognized electronics brand.",
+    "popularity": 87.45
+  },
+  {
+    "id": "clarins",
+    "name": "Clarins",
+    "logo": "/images/brands/clarins.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Clarins is a recognized beauty and personal care brand.",
+    "popularity": 87.25
+  },
+  {
+    "id": "sisley",
+    "name": "Sisley",
+    "logo": "/images/brands/sisley.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Sisley is a recognized beauty and personal care brand.",
+    "popularity": 87.25
+  },
+  {
+    "id": "lancome",
+    "name": "Lancôme",
+    "logo": "/images/brands/lancome.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Lancôme is a recognized beauty and personal care brand.",
+    "popularity": 87.2
+  },
+  {
+    "id": "tatcha",
+    "name": "Tatcha",
+    "logo": "/images/brands/tatcha.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Tatcha is a recognized beauty and personal care brand.",
+    "popularity": 87.1
+  },
+  {
+    "id": "k18",
+    "name": "K18",
+    "logo": "/images/brands/k18.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "K18 is a recognized beauty and personal care brand.",
+    "popularity": 86.95
+  },
+  {
+    "id": "wella",
+    "name": "Wella",
+    "logo": "/images/brands/wella.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Wella is a recognized beauty and personal care brand.",
+    "popularity": 86.95
+  },
+  {
+    "id": "clinique",
+    "name": "Clinique",
+    "logo": "/images/brands/clinique.png",
+    "sections": [
+      "beauty",
+      "deals"
+    ],
+    "country": "",
+    "description": "Clinique is a recognized beauty and personal care brand.",
+    "popularity": 86.8
+  },
+  {
+    "id": "cetaphil",
+    "name": "Cetaphil",
+    "logo": "/images/brands/cetaphil.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Cetaphil is a recognized beauty and personal care brand.",
+    "popularity": 86.7
+  },
+  {
+    "id": "braun",
+    "name": "Braun",
+    "logo": "/images/brands/braun.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Braun is a recognized beauty and personal care brand.",
+    "popularity": 86.5
+  },
+  {
+    "id": "bioderma",
+    "name": "Bioderma",
+    "logo": "/images/brands/bioderma.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Bioderma is a recognized beauty and personal care brand.",
+    "popularity": 86.35
+  },
+  {
+    "id": "foreo",
+    "name": "Foreo",
+    "logo": "/images/brands/foreo.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Foreo is a recognized beauty and personal care brand.",
+    "popularity": 86.35
+  },
+  {
+    "id": "caudalie",
+    "name": "Caudalie",
+    "logo": "/images/brands/caudalie.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Caudalie is a recognized beauty and personal care brand.",
+    "popularity": 86.3
+  },
+  {
+    "id": "redken",
+    "name": "Redken",
+    "logo": "/images/brands/redken.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Redken is a recognized beauty and personal care brand.",
+    "popularity": 86.05
+  },
+  {
+    "id": "e-l-f",
+    "name": "e.l.f.",
+    "logo": "/images/brands/e-l-f.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "e.l.f. is a recognized beauty and personal care brand.",
+    "popularity": 85.9
+  },
+  {
+    "id": "matrix",
+    "name": "Matrix",
+    "logo": "/images/brands/matrix.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Matrix is a recognized beauty and personal care brand.",
+    "popularity": 85.9
+  },
+  {
+    "id": "glossier",
+    "name": "Glossier",
+    "logo": "/images/brands/glossier.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Glossier is a recognized beauty and personal care brand.",
+    "popularity": 85.7
+  },
+  {
+    "id": "essie",
+    "name": "Essie",
+    "logo": "/images/brands/essie.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Essie is a recognized beauty and personal care brand.",
+    "popularity": 85.65
+  },
+  {
+    "id": "laneige",
+    "name": "Laneige",
+    "logo": "/images/brands/laneige.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Laneige is a recognized beauty and personal care brand.",
+    "popularity": 85.6
+  },
+  {
+    "id": "revlon",
+    "name": "Revlon",
+    "logo": "/images/brands/revlon.png",
+    "sections": [
+      "beauty",
+      "deals"
+    ],
+    "country": "",
+    "description": "Revlon is a recognized beauty and personal care brand.",
+    "popularity": 85.6
+  },
+  {
+    "id": "conair",
+    "name": "Conair",
+    "logo": "/images/brands/conair.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Conair is a recognized beauty and personal care brand.",
+    "popularity": 85.55
+  },
+  {
+    "id": "kiehl-s",
+    "name": "Kiehl's",
+    "logo": "/images/brands/kiehl-s.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Kiehl's is a recognized beauty and personal care brand.",
+    "popularity": 85.5
+  },
+  {
+    "id": "origins",
+    "name": "Origins",
+    "logo": "/images/brands/origins.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Origins is a recognized beauty and personal care brand.",
+    "popularity": 85.45
+  },
+  {
+    "id": "shiseido",
+    "name": "Shiseido",
+    "logo": "/images/brands/shiseido.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Shiseido is a recognized beauty and personal care brand.",
+    "popularity": 85.4
+  },
+  {
+    "id": "guerlain",
+    "name": "Guerlain",
+    "logo": "/images/brands/guerlain.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Guerlain is a recognized beauty and personal care brand.",
+    "popularity": 85.3
+  },
+  {
+    "id": "nuface",
+    "name": "NuFace",
+    "logo": "/images/brands/nuface.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "NuFace is a recognized beauty and personal care brand.",
+    "popularity": 85.25
+  },
+  {
+    "id": "pantene",
+    "name": "Pantene",
+    "logo": "/images/brands/pantene.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Pantene is a recognized beauty and personal care brand.",
+    "popularity": 85.15
+  },
+  {
+    "id": "aesop",
+    "name": "Aesop",
+    "logo": "/images/brands/aesop.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Aesop is a recognized beauty and personal care brand.",
+    "popularity": 85
+  },
+  {
+    "id": "amika",
+    "name": "Amika",
+    "logo": "/images/brands/amika.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Amika is a recognized beauty and personal care brand.",
+    "popularity": 84.9
+  },
+  {
+    "id": "naturium",
+    "name": "Naturium",
+    "logo": "/images/brands/naturium.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Naturium is a recognized beauty and personal care brand.",
+    "popularity": 84.9
+  },
+  {
+    "id": "too-faced",
+    "name": "Too Faced",
+    "logo": "/images/brands/too-faced.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Too Faced is a recognized beauty and personal care brand.",
+    "popularity": 84.9
+  },
+  {
+    "id": "maybelline",
+    "name": "Maybelline",
+    "logo": "/images/brands/maybelline.png",
+    "sections": [
+      "beauty",
+      "deals"
+    ],
+    "country": "",
+    "description": "Maybelline is a recognized beauty and personal care brand.",
+    "popularity": 84.85
+  },
+  {
+    "id": "milani",
+    "name": "Milani",
+    "logo": "/images/brands/milani.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Milani is a recognized beauty and personal care brand.",
+    "popularity": 84.8
+  },
+  {
+    "id": "neutrogena",
+    "name": "Neutrogena",
+    "logo": "/images/brands/neutrogena.png",
+    "sections": [
+      "beauty",
+      "deals"
+    ],
+    "country": "",
+    "description": "Neutrogena is a recognized beauty and personal care brand.",
+    "popularity": 84.75
+  },
+  {
+    "id": "olaplex",
+    "name": "Olaplex",
+    "logo": "/images/brands/olaplex.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Olaplex is a recognized beauty and personal care brand.",
+    "popularity": 84.75
+  },
+  {
+    "id": "briogeo",
+    "name": "Briogeo",
+    "logo": "/images/brands/briogeo.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Briogeo is a recognized beauty and personal care brand.",
+    "popularity": 84.7
+  },
+  {
+    "id": "obagi",
+    "name": "Obagi",
+    "logo": "/images/brands/obagi.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Obagi is a recognized beauty and personal care brand.",
+    "popularity": 84.65
+  }
+]

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-label="Two stylish shoppers with shopping bags">
+  <defs>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9a5a35"/><stop offset="1" stop-color="#6f3d27"/></linearGradient>
+    <linearGradient id="bag" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b8d2ff"/><stop offset=".55" stop-color="#6e9cff"/><stop offset="1" stop-color="#3157ce"/></linearGradient>
+  </defs>
+  <ellipse cx="260" cy="289" rx="230" ry="18" fill="#0753d6" opacity=".22"/>
+  <!-- woman -->
+  <g transform="translate(270 16)">
+    <circle cx="92" cy="73" r="40" fill="url(#skin)"/>
+    <path d="M52 63c4-48 73-54 86-10 5 18-4 34-4 34H55z" fill="#1d1b32"/>
+    <path d="M58 52c24-22 52-18 72 5-19-8-45-6-72-5z" fill="#292747"/>
+    <path d="M70 111c18-7 44-7 58 8l18 123H35l20-126z" fill="#f6a11a"/>
+    <path d="M86 119l20 123H73z" fill="#1764d9"/>
+    <path d="M36 126 12 214l15 5 37-84z" fill="url(#skin)"/>
+    <path d="M145 125l-34 104 17 7 41-98z" fill="url(#skin)"/>
+    <path d="M112 220l52 42" fill="none" stroke="url(#skin)" stroke-width="18" stroke-linecap="round"/>
+    <path d="M31 263h56v25H23z" fill="#1949a8"/>
+    <path d="M99 263h62l11 25H91z" fill="#1949a8"/>
+  </g>
+  <!-- man -->
+  <g transform="translate(58 34)">
+    <circle cx="82" cy="58" r="38" fill="url(#skin)"/>
+    <path d="M48 49c2-36 21-50 45-46 24 3 35 24 28 50-18-14-48-18-73-4z" fill="#20243b"/>
+    <path d="M60 92c14-10 34-10 48 0l30 165H24z" fill="#dbeaff"/>
+    <path d="M76 94v163H54z" fill="#c5daf6"/>
+    <path d="M24 128 3 211l16 5 31-75z" fill="url(#skin)"/>
+    <path d="M139 125l31 73-15 8-38-65z" fill="url(#skin)"/>
+    <path d="M15 207c-6 22-10 44 1 55h50l-21-56z" fill="url(#bag)"/>
+    <path d="M24 207c2-28 39-30 43-1" fill="none" stroke="#3157ce" stroke-width="7"/>
+    <path d="M42 255h50v33H34z" fill="#163d8e"/>
+    <path d="M95 255h43l10 33H88z" fill="#163d8e"/>
+  </g>
+</svg>

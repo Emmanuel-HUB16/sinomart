@@ -1,0 +1,447 @@
+[
+  {
+    "id": "new-balance",
+    "name": "New Balance",
+    "logo": "/images/brands/new-balance.png",
+    "sections": [
+      "fashion",
+      "deals"
+    ],
+    "country": "",
+    "description": "New Balance is a recognized fashion brand.",
+    "popularity": 85.85
+  },
+  {
+    "id": "dickies",
+    "name": "Dickies",
+    "logo": "/images/brands/dickies.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Dickies is a recognized fashion brand.",
+    "popularity": 85.8
+  },
+  {
+    "id": "moncler",
+    "name": "Moncler",
+    "logo": "/images/brands/moncler.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Moncler is a recognized fashion brand.",
+    "popularity": 85.6
+  },
+  {
+    "id": "everlane",
+    "name": "Everlane",
+    "logo": "/images/brands/everlane.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Everlane is a recognized fashion brand.",
+    "popularity": 85.4
+  },
+  {
+    "id": "old-navy",
+    "name": "Old Navy",
+    "logo": "/images/brands/old-navy.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Old Navy is a recognized fashion brand.",
+    "popularity": 85.2
+  },
+  {
+    "id": "balenciaga",
+    "name": "Balenciaga",
+    "logo": "/images/brands/balenciaga.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Balenciaga is a recognized fashion brand.",
+    "popularity": 85.15
+  },
+  {
+    "id": "alo-yoga",
+    "name": "Alo Yoga",
+    "logo": "/images/brands/alo-yoga.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Alo Yoga is a recognized fashion brand.",
+    "popularity": 85
+  },
+  {
+    "id": "tag-heuer",
+    "name": "TAG Heuer",
+    "logo": "/images/brands/tag-heuer.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "TAG Heuer is a recognized fashion brand.",
+    "popularity": 85
+  },
+  {
+    "id": "gymshark",
+    "name": "Gymshark",
+    "logo": "/images/brands/gymshark.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Gymshark is a recognized fashion brand.",
+    "popularity": 84.95
+  },
+  {
+    "id": "madewell",
+    "name": "Madewell",
+    "logo": "/images/brands/madewell.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Madewell is a recognized fashion brand.",
+    "popularity": 84.95
+  },
+  {
+    "id": "breitling",
+    "name": "Breitling",
+    "logo": "/images/brands/breitling.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Breitling is a recognized fashion brand.",
+    "popularity": 84.9
+  },
+  {
+    "id": "carhartt",
+    "name": "Carhartt",
+    "logo": "/images/brands/carhartt.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Carhartt is a recognized fashion brand.",
+    "popularity": 84.85
+  },
+  {
+    "id": "under-armour",
+    "name": "Under Armour",
+    "logo": "/images/brands/under-armour.png",
+    "sections": [
+      "fashion",
+      "deals"
+    ],
+    "country": "",
+    "description": "Under Armour is a recognized fashion brand.",
+    "popularity": 84.65
+  },
+  {
+    "id": "kate-spade",
+    "name": "Kate Spade",
+    "logo": "/images/brands/kate-spade.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Kate Spade is a recognized fashion brand.",
+    "popularity": 84.6
+  },
+  {
+    "id": "superdry",
+    "name": "Superdry",
+    "logo": "/images/brands/superdry.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Superdry is a recognized fashion brand.",
+    "popularity": 84.55
+  },
+  {
+    "id": "tory-burch",
+    "name": "Tory Burch",
+    "logo": "/images/brands/tory-burch.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Tory Burch is a recognized fashion brand.",
+    "popularity": 84.55
+  },
+  {
+    "id": "lululemon",
+    "name": "Lululemon",
+    "logo": "/images/brands/lululemon.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Lululemon is a recognized fashion brand.",
+    "popularity": 84.05
+  },
+  {
+    "id": "calvin-klein",
+    "name": "Calvin Klein",
+    "logo": "/images/brands/calvin-klein.png",
+    "sections": [
+      "fashion",
+      "deals"
+    ],
+    "country": "",
+    "description": "Calvin Klein is a recognized fashion brand.",
+    "popularity": 83.75
+  },
+  {
+    "id": "ralph-lauren",
+    "name": "Ralph Lauren",
+    "logo": "/images/brands/ralph-lauren.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Ralph Lauren is a recognized fashion brand.",
+    "popularity": 83.65
+  },
+  {
+    "id": "allsaints",
+    "name": "AllSaints",
+    "logo": "/images/brands/allsaints.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "AllSaints is a recognized fashion brand.",
+    "popularity": 83.5
+  },
+  {
+    "id": "marc-jacobs",
+    "name": "Marc Jacobs",
+    "logo": "/images/brands/marc-jacobs.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Marc Jacobs is a recognized fashion brand.",
+    "popularity": 83.5
+  },
+  {
+    "id": "ted-baker",
+    "name": "Ted Baker",
+    "logo": "/images/brands/ted-baker.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Ted Baker is a recognized fashion brand.",
+    "popularity": 83.45
+  },
+  {
+    "id": "samsonite",
+    "name": "Samsonite",
+    "logo": "/images/brands/samsonite.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Samsonite is a recognized fashion brand.",
+    "popularity": 83.35
+  },
+  {
+    "id": "michael-kors",
+    "name": "Michael Kors",
+    "logo": "/images/brands/michael-kors.png",
+    "sections": [
+      "fashion",
+      "deals"
+    ],
+    "country": "",
+    "description": "Michael Kors is a recognized fashion brand.",
+    "popularity": 82.65
+  },
+  {
+    "id": "louis-vuitton",
+    "name": "Louis Vuitton",
+    "logo": "/images/brands/louis-vuitton.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Louis Vuitton is a recognized fashion brand.",
+    "popularity": 82.35
+  },
+  {
+    "id": "dolce-gabbana",
+    "name": "Dolce & Gabbana",
+    "logo": "/images/brands/dolce-gabbana.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Dolce & Gabbana is a recognized fashion brand.",
+    "popularity": 82.25
+  },
+  {
+    "id": "saint-laurent",
+    "name": "Saint Laurent",
+    "logo": "/images/brands/saint-laurent.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Saint Laurent is a recognized fashion brand.",
+    "popularity": 82.2
+  },
+  {
+    "id": "the-north-face",
+    "name": "The North Face",
+    "logo": "/images/brands/the-north-face.png",
+    "sections": [
+      "fashion",
+      "deals"
+    ],
+    "country": "",
+    "description": "The North Face is a recognized fashion brand.",
+    "popularity": 82.2
+  },
+  {
+    "id": "reformation",
+    "name": "Reformation",
+    "logo": "/images/brands/reformation.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Reformation is a recognized fashion brand.",
+    "popularity": 82
+  },
+  {
+    "id": "free-people",
+    "name": "Free People",
+    "logo": "/images/brands/free-people.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Free People is a recognized fashion brand.",
+    "popularity": 81.9
+  },
+  {
+    "id": "warby-parker",
+    "name": "Warby Parker",
+    "logo": "/images/brands/warby-parker.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Warby Parker is a recognized fashion brand.",
+    "popularity": 81.75
+  },
+  {
+    "id": "tommy-hilfiger",
+    "name": "Tommy Hilfiger",
+    "logo": "/images/brands/tommy-hilfiger.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Tommy Hilfiger is a recognized fashion brand.",
+    "popularity": 81.7
+  },
+  {
+    "id": "bottega-veneta",
+    "name": "Bottega Veneta",
+    "logo": "/images/brands/bottega-veneta.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Bottega Veneta is a recognized fashion brand.",
+    "popularity": 80.75
+  },
+  {
+    "id": "canada-goose",
+    "name": "Canada Goose",
+    "logo": "/images/brands/canada-goose.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Canada Goose is a recognized fashion brand.",
+    "popularity": 80.65
+  },
+  {
+    "id": "vera-bradley",
+    "name": "Vera Bradley",
+    "logo": "/images/brands/vera-bradley.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Vera Bradley is a recognized fashion brand.",
+    "popularity": 80.4
+  },
+  {
+    "id": "american-eagle",
+    "name": "American Eagle",
+    "logo": "/images/brands/american-eagle.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "American Eagle is a recognized fashion brand.",
+    "popularity": 79.1
+  },
+  {
+    "id": "mountain-hardwear",
+    "name": "Mountain Hardwear",
+    "logo": "/images/brands/mountain-hardwear.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Mountain Hardwear is a recognized fashion brand.",
+    "popularity": 79
+  },
+  {
+    "id": "banana-republic",
+    "name": "Banana Republic",
+    "logo": "/images/brands/banana-republic.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Banana Republic is a recognized fashion brand.",
+    "popularity": 78.3
+  },
+  {
+    "id": "alexander-mcqueen",
+    "name": "Alexander McQueen",
+    "logo": "/images/brands/alexander-mcqueen.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Alexander McQueen is a recognized fashion brand.",
+    "popularity": 78
+  },
+  {
+    "id": "abercrombie-fitch",
+    "name": "Abercrombie & Fitch",
+    "logo": "/images/brands/abercrombie-fitch.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Abercrombie & Fitch is a recognized fashion brand.",
+    "popularity": 76.15
+  }
+]

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="SinoMart — Good finds, made simple">
+  <!-- OG / social share image: 1200×630, blue background, white logo + tagline -->
+  <rect width="1200" height="630" fill="#1400FF"/>
+
+  <!-- Decorative circles -->
+  <circle cx="980" cy="80" r="220" fill="#ffffff" opacity="0.04"/>
+  <circle cx="1100" cy="500" r="160" fill="#ffffff" opacity="0.03"/>
+  <circle cx="80" cy="560" r="180" fill="#ffffff" opacity="0.03"/>
+
+  <!-- Cart + Globe icon, centered left of wordmark -->
+  <g transform="translate(220, 170) scale(3.8)">
+    <path d="M2 4 L8 4 L18 36 L48 36" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M18 12 L52 12 L48 36" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="18" y1="36" x2="48" y2="36" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="25" cy="43" r="3.5" fill="none" stroke="#ffffff" stroke-width="2.8"/>
+    <circle cx="41" cy="43" r="3.5" fill="none" stroke="#ffffff" stroke-width="2.8"/>
+    <circle cx="37" cy="22" r="12" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+    <ellipse cx="37" cy="22" rx="5.5" ry="12" fill="none" stroke="#ffffff" stroke-width="1.8"/>
+    <line x1="25" y1="22" x2="49" y2="22" stroke="#ffffff" stroke-width="1.8"/>
+    <path d="M27 15 Q37 11 47 15" fill="none" stroke="#ffffff" stroke-width="1.6"/>
+    <path d="M27 29 Q37 33 47 29" fill="none" stroke="#ffffff" stroke-width="1.6"/>
+  </g>
+
+  <!-- SINOMART wordmark -->
+  <text x="470" y="350" fill="#ffffff"
+        font-family="'Arial Black', Arial, sans-serif"
+        font-size="130" font-weight="900" letter-spacing="6">SINOMART</text>
+
+  <!-- Tagline -->
+  <text x="600" y="420" text-anchor="middle" fill="#ffffff"
+        font-family="Arial, sans-serif"
+        font-size="34" font-weight="400" letter-spacing="3" opacity="0.82">GOOD FINDS, MADE SIMPLE</text>
+</svg>

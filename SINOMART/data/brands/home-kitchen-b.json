@@ -1,0 +1,496 @@
+[
+  {
+    "id": "pottery-barn",
+    "name": "Pottery Barn",
+    "logo": "/images/brands/pottery-barn.png",
+    "sections": [
+      "home",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Pottery Barn is a recognized home brand.",
+    "popularity": 86.8
+  },
+  {
+    "id": "cuisinart",
+    "name": "Cuisinart",
+    "logo": "/images/brands/cuisinart.png",
+    "sections": [
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "Cuisinart is a recognized home-kitchen brand.",
+    "popularity": 86.65
+  },
+  {
+    "id": "greenpan",
+    "name": "GreenPan",
+    "logo": "/images/brands/greenpan.png",
+    "sections": [
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "GreenPan is a recognized home-kitchen brand.",
+    "popularity": 86.65
+  },
+  {
+    "id": "nespresso",
+    "name": "Nespresso",
+    "logo": "/images/brands/nespresso.png",
+    "sections": [
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "Nespresso is a recognized home-kitchen brand.",
+    "popularity": 86.6
+  },
+  {
+    "id": "de-longhi",
+    "name": "De'Longhi",
+    "logo": "/images/brands/de-longhi.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "De'Longhi is a recognized home-kitchen brand.",
+    "popularity": 86.5
+  },
+  {
+    "id": "zwilling",
+    "name": "Zwilling",
+    "logo": "/images/brands/zwilling.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Zwilling is a recognized home-kitchen brand.",
+    "popularity": 86.5
+  },
+  {
+    "id": "diptyque",
+    "name": "Diptyque",
+    "logo": "/images/brands/diptyque.png",
+    "sections": [
+      "home",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Diptyque is a recognized home brand.",
+    "popularity": 86.45
+  },
+  {
+    "id": "boll-branch",
+    "name": "Boll & Branch",
+    "logo": "/images/brands/boll-branch.png",
+    "sections": [
+      "home",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Boll & Branch is a recognized home brand.",
+    "popularity": 86.35
+  },
+  {
+    "id": "henckels",
+    "name": "Henckels",
+    "logo": "/images/brands/henckels.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Henckels is a recognized home-kitchen brand.",
+    "popularity": 86.35
+  },
+  {
+    "id": "kenmore",
+    "name": "Kenmore",
+    "logo": "/images/brands/kenmore.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Kenmore is a recognized home-kitchen brand.",
+    "popularity": 86.3
+  },
+  {
+    "id": "kitchenaid",
+    "name": "KitchenAid",
+    "logo": "/images/brands/kitchenaid.png",
+    "sections": [
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "KitchenAid is a recognized home-kitchen brand.",
+    "popularity": 85.95
+  },
+  {
+    "id": "calphalon",
+    "name": "Calphalon",
+    "logo": "/images/brands/calphalon.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Calphalon is a recognized home-kitchen brand.",
+    "popularity": 85.9
+  },
+  {
+    "id": "le-creuset",
+    "name": "Le Creuset",
+    "logo": "/images/brands/le-creuset.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Le Creuset is a recognized home-kitchen brand.",
+    "popularity": 85.7
+  },
+  {
+    "id": "sub-zero",
+    "name": "Sub-Zero",
+    "logo": "/images/brands/sub-zero.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Sub-Zero is a recognized home-kitchen brand.",
+    "popularity": 85.1
+  },
+  {
+    "id": "philips-hue",
+    "name": "Philips Hue",
+    "logo": "/images/brands/philips-hue.png",
+    "sections": [
+      "home",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Philips Hue is a recognized home brand.",
+    "popularity": 85.05
+  },
+  {
+    "id": "monogram",
+    "name": "Monogram",
+    "logo": "/images/brands/monogram.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Monogram is a recognized home-kitchen brand.",
+    "popularity": 84.95
+  },
+  {
+    "id": "instant-pot",
+    "name": "Instant Pot",
+    "logo": "/images/brands/instant-pot.png",
+    "sections": [
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "Instant Pot is a recognized home-kitchen brand.",
+    "popularity": 84.85
+  },
+  {
+    "id": "whirlpool",
+    "name": "Whirlpool",
+    "logo": "/images/brands/whirlpool.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Whirlpool is a recognized home-kitchen brand.",
+    "popularity": 84.5
+  },
+  {
+    "id": "noritake",
+    "name": "Noritake",
+    "logo": "/images/brands/noritake.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Noritake is a recognized home-kitchen brand.",
+    "popularity": 84.45
+  },
+  {
+    "id": "victorinox",
+    "name": "Victorinox",
+    "logo": "/images/brands/victorinox.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Victorinox is a recognized home-kitchen brand.",
+    "popularity": 84.4
+  },
+  {
+    "id": "hampton-bay",
+    "name": "Hampton Bay",
+    "logo": "/images/brands/hampton-bay.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Hampton Bay is a recognized home-kitchen brand.",
+    "popularity": 84.3
+  },
+  {
+    "id": "rubbermaid",
+    "name": "Rubbermaid",
+    "logo": "/images/brands/rubbermaid.png",
+    "sections": [
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "Rubbermaid is a recognized home-kitchen brand.",
+    "popularity": 84.2
+  },
+  {
+    "id": "corningware",
+    "name": "CorningWare",
+    "logo": "/images/brands/corningware.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "CorningWare is a recognized home-kitchen brand.",
+    "popularity": 84.15
+  },
+  {
+    "id": "thermador",
+    "name": "Thermador",
+    "logo": "/images/brands/thermador.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Thermador is a recognized home-kitchen brand.",
+    "popularity": 84.15
+  },
+  {
+    "id": "tuft-needle",
+    "name": "Tuft & Needle",
+    "logo": "/images/brands/tuft-needle.png",
+    "sections": [
+      "home",
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "Tuft & Needle is a recognized home brand.",
+    "popularity": 84.05
+  },
+  {
+    "id": "rachael-ray",
+    "name": "Rachael Ray",
+    "logo": "/images/brands/rachael-ray.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Rachael Ray is a recognized home-kitchen brand.",
+    "popularity": 84
+  },
+  {
+    "id": "sharkninja",
+    "name": "SharkNinja",
+    "logo": "/images/brands/sharkninja.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "SharkNinja is a recognized home-kitchen brand.",
+    "popularity": 83.95
+  },
+  {
+    "id": "frigidaire",
+    "name": "Frigidaire",
+    "logo": "/images/brands/frigidaire.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Frigidaire is a recognized home-kitchen brand.",
+    "popularity": 83.35
+  },
+  {
+    "id": "tempur-pedic",
+    "name": "Tempur-Pedic",
+    "logo": "/images/brands/tempur-pedic.png",
+    "sections": [
+      "home",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Tempur-Pedic is a recognized home brand.",
+    "popularity": 83.2
+  },
+  {
+    "id": "simplehuman",
+    "name": "Simplehuman",
+    "logo": "/images/brands/simplehuman.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Simplehuman is a recognized home-kitchen brand.",
+    "popularity": 83.15
+  },
+  {
+    "id": "electrolux",
+    "name": "Electrolux",
+    "logo": "/images/brands/electrolux.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Electrolux is a recognized home-kitchen brand.",
+    "popularity": 82.85
+  },
+  {
+    "id": "williams-sonoma",
+    "name": "Williams Sonoma",
+    "logo": "/images/brands/williams-sonoma.png",
+    "sections": [
+      "home",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Williams Sonoma is a recognized home brand.",
+    "popularity": 82.8
+  },
+  {
+    "id": "tupperware",
+    "name": "Tupperware",
+    "logo": "/images/brands/tupperware.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Tupperware is a recognized home-kitchen brand.",
+    "popularity": 82.7
+  },
+  {
+    "id": "black-decker",
+    "name": "Black+Decker",
+    "logo": "/images/brands/black-decker.png",
+    "sections": [
+      "home",
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "Black+Decker is a recognized home brand.",
+    "popularity": 82
+  },
+  {
+    "id": "bed-bath-beyond",
+    "name": "Bed Bath & Beyond",
+    "logo": "/images/brands/bed-bath-beyond.png",
+    "sections": [
+      "home",
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "Bed Bath & Beyond is a recognized home brand.",
+    "popularity": 81.85
+  },
+  {
+    "id": "yankee-candle",
+    "name": "Yankee Candle",
+    "logo": "/images/brands/yankee-candle.png",
+    "sections": [
+      "home",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Yankee Candle is a recognized home brand.",
+    "popularity": 81.5
+  },
+  {
+    "id": "joseph-joseph",
+    "name": "Joseph Joseph",
+    "logo": "/images/brands/joseph-joseph.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Joseph Joseph is a recognized home-kitchen brand.",
+    "popularity": 81.1
+  },
+  {
+    "id": "the-company-store",
+    "name": "The Company Store",
+    "logo": "/images/brands/the-company-store.png",
+    "sections": [
+      "home",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "The Company Store is a recognized home brand.",
+    "popularity": 80.45
+  },
+  {
+    "id": "oxo-good-grips",
+    "name": "OXO Good Grips",
+    "logo": "/images/brands/oxo-good-grips.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "OXO Good Grips is a recognized home-kitchen brand.",
+    "popularity": 80.05
+  },
+  {
+    "id": "sleep-number",
+    "name": "Sleep Number",
+    "logo": "/images/brands/sleep-number.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Sleep Number is a recognized home-kitchen brand.",
+    "popularity": 79.85
+  },
+  {
+    "id": "villeroy-boch",
+    "name": "Villeroy & Boch",
+    "logo": "/images/brands/villeroy-boch.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "Villeroy & Boch is a recognized home-kitchen brand.",
+    "popularity": 79.5
+  },
+  {
+    "id": "the-container-store",
+    "name": "The Container Store",
+    "logo": "/images/brands/the-container-store.png",
+    "sections": [
+      "home",
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "The Container Store is a recognized home brand.",
+    "popularity": 76.4
+  },
+  {
+    "id": "august-smart-lock",
+    "name": "August Smart Lock",
+    "logo": "/images/brands/august-smart-lock.png",
+    "sections": [
+      "home-kitchen"
+    ],
+    "country": "",
+    "description": "August Smart Lock is a recognized home-kitchen brand.",
+    "popularity": 73.7
+  }
+]

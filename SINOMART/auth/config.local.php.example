@@ -1,0 +1,15 @@
+<?php
+// Copy this file to config.local.php. Never commit real database credentials.
+return [
+    'db' => [
+        'host' => '127.0.0.1',
+        'port' => '3306',
+        'name' => 'sinomart',
+        'user' => 'root',
+        'pass' => '',
+    ],
+    'app_url' => 'http://localhost/SINOMART',
+    'reset_email_enabled' => false,
+    'mail_from' => 'no-reply@localhost',
+    'mail_from_name' => 'SinoMart',
+];

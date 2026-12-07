@@ -1,0 +1,498 @@
+[
+  {
+    "id": "logitech-g",
+    "name": "Logitech G",
+    "logo": "/images/brands/logitech-g.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Logitech G is a recognized gaming brand.",
+    "popularity": 87.65
+  },
+  {
+    "id": "razer-gold",
+    "name": "Razer Gold",
+    "logo": "/images/brands/razer-gold.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Razer Gold is a recognized gaming brand.",
+    "popularity": 87.3
+  },
+  {
+    "id": "rebellion",
+    "name": "Rebellion",
+    "logo": "/images/brands/rebellion.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Rebellion is a recognized gaming brand.",
+    "popularity": 87.3
+  },
+  {
+    "id": "htc-vive",
+    "name": "HTC Vive",
+    "logo": "/images/brands/htc-vive.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "HTC Vive is a recognized gaming brand.",
+    "popularity": 87.2
+  },
+  {
+    "id": "activision",
+    "name": "Activision",
+    "logo": "/images/brands/activision.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Activision is a recognized gaming brand.",
+    "popularity": 87.05
+  },
+  {
+    "id": "epic-games",
+    "name": "Epic Games",
+    "logo": "/images/brands/epic-games.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Epic Games is a recognized gaming brand.",
+    "popularity": 87
+  },
+  {
+    "id": "turtle-beach",
+    "name": "Turtle Beach",
+    "logo": "/images/brands/turtle-beach.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Turtle Beach is a recognized gaming brand.",
+    "popularity": 87
+  },
+  {
+    "id": "pdp-victrix",
+    "name": "PDP Victrix",
+    "logo": "/images/brands/pdp-victrix.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "PDP Victrix is a recognized gaming brand.",
+    "popularity": 86.9
+  },
+  {
+    "id": "hoyoverse",
+    "name": "HoYoverse",
+    "logo": "/images/brands/hoyoverse.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "HoYoverse is a recognized gaming brand.",
+    "popularity": 86.7
+  },
+  {
+    "id": "thrustmaster",
+    "name": "Thrustmaster",
+    "logo": "/images/brands/thrustmaster.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Thrustmaster is a recognized gaming brand.",
+    "popularity": 86.65
+  },
+  {
+    "id": "wargaming",
+    "name": "Wargaming",
+    "logo": "/images/brands/wargaming.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Wargaming is a recognized gaming brand.",
+    "popularity": 86.65
+  },
+  {
+    "id": "amd-ryzen",
+    "name": "AMD Ryzen",
+    "logo": "/images/brands/amd-ryzen.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "AMD Ryzen is a recognized gaming brand.",
+    "popularity": 85.85
+  },
+  {
+    "id": "riot-games",
+    "name": "Riot Games",
+    "logo": "/images/brands/riot-games.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Riot Games is a recognized gaming brand.",
+    "popularity": 85.85
+  },
+  {
+    "id": "square-enix",
+    "name": "Square Enix",
+    "logo": "/images/brands/square-enix.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Square Enix is a recognized gaming brand.",
+    "popularity": 85.8
+  },
+  {
+    "id": "razer-cortex",
+    "name": "Razer Cortex",
+    "logo": "/images/brands/razer-cortex.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Razer Cortex is a recognized gaming brand.",
+    "popularity": 85.7
+  },
+  {
+    "id": "koei-tecmo",
+    "name": "Koei Tecmo",
+    "logo": "/images/brands/koei-tecmo.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Koei Tecmo is a recognized gaming brand.",
+    "popularity": 85.5
+  },
+  {
+    "id": "lg-ultragear",
+    "name": "LG UltraGear",
+    "logo": "/images/brands/lg-ultragear.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "LG UltraGear is a recognized gaming brand.",
+    "popularity": 85.5
+  },
+  {
+    "id": "meta-quest",
+    "name": "Meta Quest",
+    "logo": "/images/brands/meta-quest.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Meta Quest is a recognized gaming brand.",
+    "popularity": 85.25
+  },
+  {
+    "id": "cooler-master",
+    "name": "Cooler Master",
+    "logo": "/images/brands/cooler-master.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Cooler Master is a recognized gaming brand.",
+    "popularity": 85.15
+  },
+  {
+    "id": "naughty-dog",
+    "name": "Naughty Dog",
+    "logo": "/images/brands/naughty-dog.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Naughty Dog is a recognized gaming brand.",
+    "popularity": 85.1
+  },
+  {
+    "id": "bandai-namco",
+    "name": "Bandai Namco",
+    "logo": "/images/brands/bandai-namco.png",
+    "sections": [
+      "gaming",
+      "kids"
+    ],
+    "country": "",
+    "description": "Bandai Namco is a recognized gaming brand.",
+    "popularity": 84.9
+  },
+  {
+    "id": "pearl-abyss",
+    "name": "Pearl Abyss",
+    "logo": "/images/brands/pearl-abyss.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Pearl Abyss is a recognized gaming brand.",
+    "popularity": 84.6
+  },
+  {
+    "id": "fromsoftware",
+    "name": "FromSoftware",
+    "logo": "/images/brands/fromsoftware.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "FromSoftware is a recognized gaming brand.",
+    "popularity": 84.4
+  },
+  {
+    "id": "valve-index",
+    "name": "Valve Index",
+    "logo": "/images/brands/valve-index.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Valve Index is a recognized gaming brand.",
+    "popularity": 84.15
+  },
+  {
+    "id": "turtle-rock",
+    "name": "Turtle Rock",
+    "logo": "/images/brands/turtle-rock.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Turtle Rock is a recognized gaming brand.",
+    "popularity": 84
+  },
+  {
+    "id": "nacon-gaming",
+    "name": "Nacon Gaming",
+    "logo": "/images/brands/nacon-gaming.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Nacon Gaming is a recognized gaming brand.",
+    "popularity": 83.3
+  },
+  {
+    "id": "intel-gaming",
+    "name": "Intel Gaming",
+    "logo": "/images/brands/intel-gaming.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Intel Gaming is a recognized gaming brand.",
+    "popularity": 82.9
+  },
+  {
+    "id": "tencent-games",
+    "name": "Tencent Games",
+    "logo": "/images/brands/tencent-games.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Tencent Games is a recognized gaming brand.",
+    "popularity": 82.8
+  },
+  {
+    "id": "netease-games",
+    "name": "NetEase Games",
+    "logo": "/images/brands/netease-games.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "NetEase Games is a recognized gaming brand.",
+    "popularity": 82.75
+  },
+  {
+    "id": "rockstar-games",
+    "name": "Rockstar Games",
+    "logo": "/images/brands/rockstar-games.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Rockstar Games is a recognized gaming brand.",
+    "popularity": 82.65
+  },
+  {
+    "id": "cd-projekt-red",
+    "name": "CD PROJEKT RED",
+    "logo": "/images/brands/cd-projekt-red.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "CD PROJEKT RED is a recognized gaming brand.",
+    "popularity": 82.6
+  },
+  {
+    "id": "samsung-odyssey",
+    "name": "Samsung Odyssey",
+    "logo": "/images/brands/samsung-odyssey.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Samsung Odyssey is a recognized gaming brand.",
+    "popularity": 82.55
+  },
+  {
+    "id": "io-interactive",
+    "name": "IO Interactive",
+    "logo": "/images/brands/io-interactive.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "IO Interactive is a recognized gaming brand.",
+    "popularity": 82.2
+  },
+  {
+    "id": "electronic-arts",
+    "name": "Electronic Arts",
+    "logo": "/images/brands/electronic-arts.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Electronic Arts is a recognized gaming brand.",
+    "popularity": 82.1
+  },
+  {
+    "id": "larian-studios",
+    "name": "Larian Studios",
+    "logo": "/images/brands/larian-studios.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Larian Studios is a recognized gaming brand.",
+    "popularity": 81.9
+  },
+  {
+    "id": "lenovo-legion",
+    "name": "Lenovo Legion",
+    "logo": "/images/brands/lenovo-legion.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Lenovo Legion is a recognized gaming brand.",
+    "popularity": 81.8
+  },
+  {
+    "id": "dell-g-series",
+    "name": "Dell G Series",
+    "logo": "/images/brands/dell-g-series.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Dell G Series is a recognized gaming brand.",
+    "popularity": 81.7
+  },
+  {
+    "id": "insomniac-games",
+    "name": "insomniac Games",
+    "logo": "/images/brands/insomniac-games.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "insomniac Games is a recognized gaming brand.",
+    "popularity": 81.15
+  },
+  {
+    "id": "nvidia-geforce",
+    "name": "NVIDIA GeForce",
+    "logo": "/images/brands/nvidia-geforce.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "NVIDIA GeForce is a recognized gaming brand.",
+    "popularity": 80.95
+  },
+  {
+    "id": "devolver-digital",
+    "name": "Devolver Digital",
+    "logo": "/images/brands/devolver-digital.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Devolver Digital is a recognized gaming brand.",
+    "popularity": 80.25
+  },
+  {
+    "id": "warner-bros-games",
+    "name": "Warner Bros. Games",
+    "logo": "/images/brands/warner-bros-games.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Warner Bros. Games is a recognized gaming brand.",
+    "popularity": 79.55
+  },
+  {
+    "id": "paradox-interactive",
+    "name": "Paradox Interactive",
+    "logo": "/images/brands/paradox-interactive.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Paradox Interactive is a recognized gaming brand.",
+    "popularity": 77.35
+  },
+  {
+    "id": "take-two-interactive",
+    "name": "Take-Two Interactive",
+    "logo": "/images/brands/take-two-interactive.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Take-Two Interactive is a recognized gaming brand.",
+    "popularity": 77.15
+  },
+  {
+    "id": "respawn-entertainment",
+    "name": "Respawn Entertainment",
+    "logo": "/images/brands/respawn-entertainment.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Respawn Entertainment is a recognized gaming brand.",
+    "popularity": 75.05
+  },
+  {
+    "id": "blizzard-entertainment",
+    "name": "Blizzard Entertainment",
+    "logo": "/images/brands/blizzard-entertainment.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Blizzard Entertainment is a recognized gaming brand.",
+    "popularity": 74.45
+  }
+]

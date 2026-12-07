@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="SinoMart logo">
+  <!-- Blue background square -->
+  <rect width="320" height="320" fill="#1400FF"/>
+
+  <!-- Shopping cart body -->
+  <path d="M78 95 L88 95 L108 195 L240 195 L258 118 L108 118" fill="none" stroke="#ffffff" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Cart base bar -->
+  <line x1="108" y1="195" x2="240" y2="195" stroke="#ffffff" stroke-width="11" stroke-linecap="round"/>
+  <!-- Cart left wheel -->
+  <circle cx="135" cy="215" r="12" fill="none" stroke="#ffffff" stroke-width="10"/>
+  <!-- Cart right wheel -->
+  <circle cx="213" cy="215" r="12" fill="none" stroke="#ffffff" stroke-width="10"/>
+
+  <!-- Globe circle -->
+  <circle cx="183" cy="148" r="52" fill="none" stroke="#ffffff" stroke-width="9"/>
+  <!-- Globe vertical meridian -->
+  <ellipse cx="183" cy="148" rx="24" ry="52" fill="none" stroke="#ffffff" stroke-width="7"/>
+  <!-- Globe horizontal equator -->
+  <line x1="131" y1="148" x2="235" y2="148" stroke="#ffffff" stroke-width="7"/>
+  <!-- Globe upper latitude -->
+  <path d="M139 120 Q183 112 227 120" fill="none" stroke="#ffffff" stroke-width="6"/>
+  <!-- Globe lower latitude -->
+  <path d="M139 176 Q183 184 227 176" fill="none" stroke="#ffffff" stroke-width="6"/>
+
+  <!-- Africa continent silhouette (simplified) -->
+  <path d="M177 130 L191 130 L196 138 L194 150 L189 158 L185 168 L180 165 L175 155 L172 144 L174 136 Z" fill="#1400FF" stroke="#ffffff" stroke-width="1.5"/>
+
+  <!-- SINOMART wordmark -->
+  <text x="160" y="268" text-anchor="middle" fill="#ffffff"
+        font-family="Arial Black, Arial, sans-serif"
+        font-size="38" font-weight="900" letter-spacing="3">SINOMART</text>
+</svg>

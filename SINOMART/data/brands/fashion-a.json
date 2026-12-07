@@ -1,0 +1,676 @@
+[
+  {
+    "id": "on",
+    "name": "On",
+    "logo": "/images/brands/on.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "On is a recognized fashion brand.",
+    "popularity": 94.35
+  },
+  {
+    "id": "nike",
+    "name": "Nike",
+    "logo": "/images/brands/nike.png",
+    "sections": [
+      "fashion",
+      "deals"
+    ],
+    "country": "",
+    "description": "Nike is a recognized fashion brand.",
+    "popularity": 93
+  },
+  {
+    "id": "puma",
+    "name": "Puma",
+    "logo": "/images/brands/puma.png",
+    "sections": [
+      "fashion",
+      "deals"
+    ],
+    "country": "",
+    "description": "Puma is a recognized fashion brand.",
+    "popularity": 92.9
+  },
+  {
+    "id": "lee",
+    "name": "Lee",
+    "logo": "/images/brands/lee.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Lee is a recognized fashion brand.",
+    "popularity": 92.8
+  },
+  {
+    "id": "vans",
+    "name": "Vans",
+    "logo": "/images/brands/vans.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Vans is a recognized fashion brand.",
+    "popularity": 92.6
+  },
+  {
+    "id": "hoka",
+    "name": "Hoka",
+    "logo": "/images/brands/hoka.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Hoka is a recognized fashion brand.",
+    "popularity": 92.3
+  },
+  {
+    "id": "fila",
+    "name": "Fila",
+    "logo": "/images/brands/fila.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Fila is a recognized fashion brand.",
+    "popularity": 92.25
+  },
+  {
+    "id": "asics",
+    "name": "ASICS",
+    "logo": "/images/brands/asics.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "ASICS is a recognized fashion brand.",
+    "popularity": 91.75
+  },
+  {
+    "id": "crocs",
+    "name": "Crocs",
+    "logo": "/images/brands/crocs.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Crocs is a recognized fashion brand.",
+    "popularity": 91.5
+  },
+  {
+    "id": "adidas",
+    "name": "Adidas",
+    "logo": "/images/brands/adidas.png",
+    "sections": [
+      "fashion",
+      "deals"
+    ],
+    "country": "",
+    "description": "Adidas is a recognized fashion brand.",
+    "popularity": 90.95
+  },
+  {
+    "id": "dior",
+    "name": "Dior",
+    "logo": "/images/brands/dior.png",
+    "sections": [
+      "fashion",
+      "beauty"
+    ],
+    "country": "",
+    "description": "Dior is a recognized fashion brand.",
+    "popularity": 90.9
+  },
+  {
+    "id": "reebok",
+    "name": "Reebok",
+    "logo": "/images/brands/reebok.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Reebok is a recognized fashion brand.",
+    "popularity": 90.8
+  },
+  {
+    "id": "brooks",
+    "name": "Brooks",
+    "logo": "/images/brands/brooks.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Brooks is a recognized fashion brand.",
+    "popularity": 90.7
+  },
+  {
+    "id": "h-m",
+    "name": "H&M",
+    "logo": "/images/brands/h-m.png",
+    "sections": [
+      "fashion",
+      "deals"
+    ],
+    "country": "",
+    "description": "H&M is a recognized fashion brand.",
+    "popularity": 90.55
+  },
+  {
+    "id": "gucci",
+    "name": "Gucci",
+    "logo": "/images/brands/gucci.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Gucci is a recognized fashion brand.",
+    "popularity": 90.5
+  },
+  {
+    "id": "cos",
+    "name": "COS",
+    "logo": "/images/brands/cos.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "COS is a recognized fashion brand.",
+    "popularity": 90.45
+  },
+  {
+    "id": "prada",
+    "name": "Prada",
+    "logo": "/images/brands/prada.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Prada is a recognized fashion brand.",
+    "popularity": 90.45
+  },
+  {
+    "id": "gap",
+    "name": "Gap",
+    "logo": "/images/brands/gap.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Gap is a recognized fashion brand.",
+    "popularity": 90.25
+  },
+  {
+    "id": "marmot",
+    "name": "Marmot",
+    "logo": "/images/brands/marmot.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Marmot is a recognized fashion brand.",
+    "popularity": 89.95
+  },
+  {
+    "id": "levi-s",
+    "name": "Levi's",
+    "logo": "/images/brands/levi-s.png",
+    "sections": [
+      "fashion",
+      "deals"
+    ],
+    "country": "",
+    "description": "Levi's is a recognized fashion brand.",
+    "popularity": 89.9
+  },
+  {
+    "id": "coach",
+    "name": "Coach",
+    "logo": "/images/brands/coach.png",
+    "sections": [
+      "fashion",
+      "deals"
+    ],
+    "country": "",
+    "description": "Coach is a recognized fashion brand.",
+    "popularity": 89.7
+  },
+  {
+    "id": "zara",
+    "name": "Zara",
+    "logo": "/images/brands/zara.png",
+    "sections": [
+      "fashion",
+      "deals"
+    ],
+    "country": "",
+    "description": "Zara is a recognized fashion brand.",
+    "popularity": 89.6
+  },
+  {
+    "id": "armani",
+    "name": "Armani",
+    "logo": "/images/brands/armani.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Armani is a recognized fashion brand.",
+    "popularity": 89.55
+  },
+  {
+    "id": "salomon",
+    "name": "Salomon",
+    "logo": "/images/brands/salomon.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Salomon is a recognized fashion brand.",
+    "popularity": 89.4
+  },
+  {
+    "id": "casio",
+    "name": "Casio",
+    "logo": "/images/brands/casio.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Casio is a recognized fashion brand.",
+    "popularity": 89.35
+  },
+  {
+    "id": "seiko",
+    "name": "Seiko",
+    "logo": "/images/brands/seiko.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Seiko is a recognized fashion brand.",
+    "popularity": 89.3
+  },
+  {
+    "id": "timex",
+    "name": "Timex",
+    "logo": "/images/brands/timex.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Timex is a recognized fashion brand.",
+    "popularity": 89.2
+  },
+  {
+    "id": "omega",
+    "name": "Omega",
+    "logo": "/images/brands/omega.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Omega is a recognized fashion brand.",
+    "popularity": 89.1
+  },
+  {
+    "id": "rolex",
+    "name": "Rolex",
+    "logo": "/images/brands/rolex.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Rolex is a recognized fashion brand.",
+    "popularity": 89.05
+  },
+  {
+    "id": "hermes",
+    "name": "Hermès",
+    "logo": "/images/brands/hermes.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Hermès is a recognized fashion brand.",
+    "popularity": 88.85
+  },
+  {
+    "id": "chanel",
+    "name": "Chanel",
+    "logo": "/images/brands/chanel.png",
+    "sections": [
+      "fashion",
+      "beauty"
+    ],
+    "country": "",
+    "description": "Chanel is a recognized fashion brand.",
+    "popularity": 88.8
+  },
+  {
+    "id": "converse",
+    "name": "Converse",
+    "logo": "/images/brands/converse.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Converse is a recognized fashion brand.",
+    "popularity": 88.55
+  },
+  {
+    "id": "mango",
+    "name": "Mango",
+    "logo": "/images/brands/mango.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Mango is a recognized fashion brand.",
+    "popularity": 88.5
+  },
+  {
+    "id": "fossil",
+    "name": "Fossil",
+    "logo": "/images/brands/fossil.png",
+    "sections": [
+      "fashion",
+      "deals"
+    ],
+    "country": "",
+    "description": "Fossil is a recognized fashion brand.",
+    "popularity": 88.45
+  },
+  {
+    "id": "skechers",
+    "name": "Skechers",
+    "logo": "/images/brands/skechers.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Skechers is a recognized fashion brand.",
+    "popularity": 88.45
+  },
+  {
+    "id": "tissot",
+    "name": "Tissot",
+    "logo": "/images/brands/tissot.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Tissot is a recognized fashion brand.",
+    "popularity": 88.4
+  },
+  {
+    "id": "tumi",
+    "name": "Tumi",
+    "logo": "/images/brands/tumi.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Tumi is a recognized fashion brand.",
+    "popularity": 88.3
+  },
+  {
+    "id": "versace",
+    "name": "Versace",
+    "logo": "/images/brands/versace.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Versace is a recognized fashion brand.",
+    "popularity": 88.3
+  },
+  {
+    "id": "away",
+    "name": "Away",
+    "logo": "/images/brands/away.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Away is a recognized fashion brand.",
+    "popularity": 88.25
+  },
+  {
+    "id": "swatch",
+    "name": "Swatch",
+    "logo": "/images/brands/swatch.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Swatch is a recognized fashion brand.",
+    "popularity": 88.15
+  },
+  {
+    "id": "columbia",
+    "name": "Columbia",
+    "logo": "/images/brands/columbia.png",
+    "sections": [
+      "fashion",
+      "deals"
+    ],
+    "country": "",
+    "description": "Columbia is a recognized fashion brand.",
+    "popularity": 88.1
+  },
+  {
+    "id": "a-p-c",
+    "name": "A.P.C.",
+    "logo": "/images/brands/a-p-c.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "A.P.C. is a recognized fashion brand.",
+    "popularity": 88.05
+  },
+  {
+    "id": "balmain",
+    "name": "Balmain",
+    "logo": "/images/brands/balmain.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Balmain is a recognized fashion brand.",
+    "popularity": 88.05
+  },
+  {
+    "id": "wrangler",
+    "name": "Wrangler",
+    "logo": "/images/brands/wrangler.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Wrangler is a recognized fashion brand.",
+    "popularity": 87.85
+  },
+  {
+    "id": "oakley",
+    "name": "Oakley",
+    "logo": "/images/brands/oakley.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Oakley is a recognized fashion brand.",
+    "popularity": 87.8
+  },
+  {
+    "id": "persol",
+    "name": "Persol",
+    "logo": "/images/brands/persol.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Persol is a recognized fashion brand.",
+    "popularity": 87.7
+  },
+  {
+    "id": "uniqlo",
+    "name": "Uniqlo",
+    "logo": "/images/brands/uniqlo.png",
+    "sections": [
+      "fashion",
+      "deals"
+    ],
+    "country": "",
+    "description": "Uniqlo is a recognized fashion brand.",
+    "popularity": 87.65
+  },
+  {
+    "id": "burberry",
+    "name": "Burberry",
+    "logo": "/images/brands/burberry.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Burberry is a recognized fashion brand.",
+    "popularity": 87.4
+  },
+  {
+    "id": "j-crew",
+    "name": "J.Crew",
+    "logo": "/images/brands/j-crew.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "J.Crew is a recognized fashion brand.",
+    "popularity": 87.35
+  },
+  {
+    "id": "citizen",
+    "name": "Citizen",
+    "logo": "/images/brands/citizen.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Citizen is a recognized fashion brand.",
+    "popularity": 87.25
+  },
+  {
+    "id": "patagonia",
+    "name": "Patagonia",
+    "logo": "/images/brands/patagonia.png",
+    "sections": [
+      "fashion",
+      "deals"
+    ],
+    "country": "",
+    "description": "Patagonia is a recognized fashion brand.",
+    "popularity": 87.15
+  },
+  {
+    "id": "arc-teryx",
+    "name": "Arc'teryx",
+    "logo": "/images/brands/arc-teryx.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Arc'teryx is a recognized fashion brand.",
+    "popularity": 87.05
+  },
+  {
+    "id": "cartier",
+    "name": "Cartier",
+    "logo": "/images/brands/cartier.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Cartier is a recognized fashion brand.",
+    "popularity": 86.95
+  },
+  {
+    "id": "givenchy",
+    "name": "Givenchy",
+    "logo": "/images/brands/givenchy.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Givenchy is a recognized fashion brand.",
+    "popularity": 86.95
+  },
+  {
+    "id": "ray-ban",
+    "name": "Ray-Ban",
+    "logo": "/images/brands/ray-ban.png",
+    "sections": [
+      "fashion",
+      "deals"
+    ],
+    "country": "",
+    "description": "Ray-Ban is a recognized fashion brand.",
+    "popularity": 86.85
+  },
+  {
+    "id": "hugo-boss",
+    "name": "Hugo Boss",
+    "logo": "/images/brands/hugo-boss.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Hugo Boss is a recognized fashion brand.",
+    "popularity": 86.6
+  },
+  {
+    "id": "osprey",
+    "name": "Osprey",
+    "logo": "/images/brands/osprey.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Osprey is a recognized fashion brand.",
+    "popularity": 86.2
+  },
+  {
+    "id": "the-row",
+    "name": "The Row",
+    "logo": "/images/brands/the-row.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "The Row is a recognized fashion brand.",
+    "popularity": 86.1
+  },
+  {
+    "id": "valentino",
+    "name": "Valentino",
+    "logo": "/images/brands/valentino.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Valentino is a recognized fashion brand.",
+    "popularity": 86.1
+  },
+  {
+    "id": "athleta",
+    "name": "Athleta",
+    "logo": "/images/brands/athleta.png",
+    "sections": [
+      "fashion"
+    ],
+    "country": "",
+    "description": "Athleta is a recognized fashion brand.",
+    "popularity": 85.9
+  }
+]

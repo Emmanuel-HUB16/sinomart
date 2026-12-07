@@ -1,0 +1,510 @@
+[
+  {
+    "id": "algenist",
+    "name": "Algenist",
+    "logo": "/images/brands/algenist.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Algenist is a recognized beauty and personal care brand.",
+    "popularity": 84.3
+  },
+  {
+    "id": "byredo",
+    "name": "Byredo",
+    "logo": "/images/brands/byredo.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Byredo is a recognized beauty and personal care brand.",
+    "popularity": 84.1
+  },
+  {
+    "id": "tresemme",
+    "name": "TRESemmé",
+    "logo": "/images/brands/tresemme.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "TRESemmé is a recognized beauty and personal care brand.",
+    "popularity": 84.1
+  },
+  {
+    "id": "innisfree",
+    "name": "Innisfree",
+    "logo": "/images/brands/innisfree.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Innisfree is a recognized beauty and personal care brand.",
+    "popularity": 83.7
+  },
+  {
+    "id": "sulwhasoo",
+    "name": "Sulwhasoo",
+    "logo": "/images/brands/sulwhasoo.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Sulwhasoo is a recognized beauty and personal care brand.",
+    "popularity": 83.65
+  },
+  {
+    "id": "burt-s-bees",
+    "name": "Burt's Bees",
+    "logo": "/images/brands/burt-s-bees.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Burt's Bees is a recognized beauty and personal care brand.",
+    "popularity": 83.4
+  },
+  {
+    "id": "le-labo",
+    "name": "Le Labo",
+    "logo": "/images/brands/le-labo.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Le Labo is a recognized beauty and personal care brand.",
+    "popularity": 83.05
+  },
+  {
+    "id": "the-ordinary",
+    "name": "The Ordinary",
+    "logo": "/images/brands/the-ordinary.png",
+    "sections": [
+      "beauty",
+      "deals"
+    ],
+    "country": "",
+    "description": "The Ordinary is a recognized beauty and personal care brand.",
+    "popularity": 82.95
+  },
+  {
+    "id": "urban-decay",
+    "name": "Urban Decay",
+    "logo": "/images/brands/urban-decay.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Urban Decay is a recognized beauty and personal care brand.",
+    "popularity": 82.95
+  },
+  {
+    "id": "kerastase",
+    "name": "Kérastase",
+    "logo": "/images/brands/kerastase.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Kérastase is a recognized beauty and personal care brand.",
+    "popularity": 82.85
+  },
+  {
+    "id": "rare-beauty",
+    "name": "Rare Beauty",
+    "logo": "/images/brands/rare-beauty.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Rare Beauty is a recognized beauty and personal care brand.",
+    "popularity": 82.75
+  },
+  {
+    "id": "bobbi-brown",
+    "name": "Bobbi Brown",
+    "logo": "/images/brands/bobbi-brown.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Bobbi Brown is a recognized beauty and personal care brand.",
+    "popularity": 82.45
+  },
+  {
+    "id": "tom-ford",
+    "name": "Tom Ford",
+    "logo": "/images/brands/tom-ford.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Tom Ford is a recognized beauty and personal care brand.",
+    "popularity": 82.35
+  },
+  {
+    "id": "beautybio",
+    "name": "BeautyBio",
+    "logo": "/images/brands/beautybio.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "BeautyBio is a recognized beauty and personal care brand.",
+    "popularity": 82.3
+  },
+  {
+    "id": "therabody",
+    "name": "TheraBody",
+    "logo": "/images/brands/therabody.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "TheraBody is a recognized beauty and personal care brand.",
+    "popularity": 82.2
+  },
+  {
+    "id": "estee-lauder",
+    "name": "Estée Lauder",
+    "logo": "/images/brands/estee-lauder.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Estée Lauder is a recognized beauty and personal care brand.",
+    "popularity": 82.15
+  },
+  {
+    "id": "colourpop",
+    "name": "ColourPop",
+    "logo": "/images/brands/colourpop.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "ColourPop is a recognized beauty and personal care brand.",
+    "popularity": 81.85
+  },
+  {
+    "id": "fenty-beauty",
+    "name": "Fenty Beauty",
+    "logo": "/images/brands/fenty-beauty.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Fenty Beauty is a recognized beauty and personal care brand.",
+    "popularity": 81.8
+  },
+  {
+    "id": "sunday-riley",
+    "name": "Sunday Riley",
+    "logo": "/images/brands/sunday-riley.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Sunday Riley is a recognized beauty and personal care brand.",
+    "popularity": 81.15
+  },
+  {
+    "id": "moroccanoil",
+    "name": "Moroccanoil",
+    "logo": "/images/brands/moroccanoil.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Moroccanoil is a recognized beauty and personal care brand.",
+    "popularity": 80.8
+  },
+  {
+    "id": "la-roche-posay",
+    "name": "La Roche-Posay",
+    "logo": "/images/brands/la-roche-posay.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "La Roche-Posay is a recognized beauty and personal care brand.",
+    "popularity": 80.6
+  },
+  {
+    "id": "it-cosmetics",
+    "name": "IT Cosmetics",
+    "logo": "/images/brands/it-cosmetics.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "IT Cosmetics is a recognized beauty and personal care brand.",
+    "popularity": 80.35
+  },
+  {
+    "id": "dior-beauty",
+    "name": "Dior Beauty",
+    "logo": "/images/brands/dior-beauty.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Dior Beauty is a recognized beauty and personal care brand.",
+    "popularity": 80.15
+  },
+  {
+    "id": "drunk-elephant",
+    "name": "Drunk Elephant",
+    "logo": "/images/brands/drunk-elephant.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Drunk Elephant is a recognized beauty and personal care brand.",
+    "popularity": 79.2
+  },
+  {
+    "id": "good-molecules",
+    "name": "Good Molecules",
+    "logo": "/images/brands/good-molecules.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Good Molecules is a recognized beauty and personal care brand.",
+    "popularity": 78.85
+  },
+  {
+    "id": "paula-s-choice",
+    "name": "Paula's Choice",
+    "logo": "/images/brands/paula-s-choice.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Paula's Choice is a recognized beauty and personal care brand.",
+    "popularity": 78.8
+  },
+  {
+    "id": "kylie-cosmetics",
+    "name": "Kylie Cosmetics",
+    "logo": "/images/brands/kylie-cosmetics.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Kylie Cosmetics is a recognized beauty and personal care brand.",
+    "popularity": 78.6
+  },
+  {
+    "id": "sally-hansen",
+    "name": "Sally Hansen",
+    "logo": "/images/brands/sally-hansen.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Sally Hansen is a recognized beauty and personal care brand.",
+    "popularity": 78.55
+  },
+  {
+    "id": "jo-malone-london",
+    "name": "Jo Malone London",
+    "logo": "/images/brands/jo-malone-london.png",
+    "sections": [
+      "home",
+      "beauty"
+    ],
+    "country": "",
+    "description": "Jo Malone London is a recognized home brand.",
+    "popularity": 78.3
+  },
+  {
+    "id": "chanel-beauty",
+    "name": "Chanel Beauty",
+    "logo": "/images/brands/chanel-beauty.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Chanel Beauty is a recognized beauty and personal care brand.",
+    "popularity": 78.1
+  },
+  {
+    "id": "armani-beauty",
+    "name": "Armani Beauty",
+    "logo": "/images/brands/armani-beauty.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Armani Beauty is a recognized beauty and personal care brand.",
+    "popularity": 78
+  },
+  {
+    "id": "pat-mcgrath-labs",
+    "name": "Pat McGrath Labs",
+    "logo": "/images/brands/pat-mcgrath-labs.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Pat McGrath Labs is a recognized beauty and personal care brand.",
+    "popularity": 77.65
+  },
+  {
+    "id": "charlotte-tilbury",
+    "name": "Charlotte Tilbury",
+    "logo": "/images/brands/charlotte-tilbury.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Charlotte Tilbury is a recognized beauty and personal care brand.",
+    "popularity": 77
+  },
+  {
+    "id": "benefit-cosmetics",
+    "name": "Benefit Cosmetics",
+    "logo": "/images/brands/benefit-cosmetics.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Benefit Cosmetics is a recognized beauty and personal care brand.",
+    "popularity": 76.85
+  },
+  {
+    "id": "skinceuticals",
+    "name": "SkinCeuticals",
+    "logo": "/images/brands/skinceuticals.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "SkinCeuticals is a recognized beauty and personal care brand.",
+    "popularity": 76.7
+  },
+  {
+    "id": "first-aid-beauty",
+    "name": "First Aid Beauty",
+    "logo": "/images/brands/first-aid-beauty.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "First Aid Beauty is a recognized beauty and personal care brand.",
+    "popularity": 76.4
+  },
+  {
+    "id": "giorgio-armani",
+    "name": "Giorgio Armani",
+    "logo": "/images/brands/giorgio-armani.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Giorgio Armani is a recognized beauty and personal care brand.",
+    "popularity": 76.2
+  },
+  {
+    "id": "tom-ford-beauty",
+    "name": "Tom Ford Beauty",
+    "logo": "/images/brands/tom-ford-beauty.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Tom Ford Beauty is a recognized beauty and personal care brand.",
+    "popularity": 76.05
+  },
+  {
+    "id": "burberry-beauty",
+    "name": "Burberry Beauty",
+    "logo": "/images/brands/burberry-beauty.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Burberry Beauty is a recognized beauty and personal care brand.",
+    "popularity": 75.45
+  },
+  {
+    "id": "yves-saint-laurent",
+    "name": "Yves Saint Laurent",
+    "logo": "/images/brands/yves-saint-laurent.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Yves Saint Laurent is a recognized beauty and personal care brand.",
+    "popularity": 75.35
+  },
+  {
+    "id": "maison-margiela",
+    "name": "Maison Margiela",
+    "logo": "/images/brands/maison-margiela.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Maison Margiela is a recognized beauty and personal care brand.",
+    "popularity": 75.15
+  },
+  {
+    "id": "youth-to-the-people",
+    "name": "Youth To The People",
+    "logo": "/images/brands/youth-to-the-people.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Youth To The People is a recognized beauty and personal care brand.",
+    "popularity": 73.95
+  },
+  {
+    "id": "augustinus-bader",
+    "name": "Augustinus Bader",
+    "logo": "/images/brands/augustinus-bader.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Augustinus Bader is a recognized beauty and personal care brand.",
+    "popularity": 73.8
+  },
+  {
+    "id": "dr-barbara-sturm",
+    "name": "Dr. Barbara Sturm",
+    "logo": "/images/brands/dr-barbara-sturm.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Dr. Barbara Sturm is a recognized beauty and personal care brand.",
+    "popularity": 73.75
+  },
+  {
+    "id": "sephora-collection",
+    "name": "Sephora Collection",
+    "logo": "/images/brands/sephora-collection.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "Sephora Collection is a recognized beauty and personal care brand.",
+    "popularity": 72.95
+  },
+  {
+    "id": "l-oreal-professionnel",
+    "name": "L'Oreal Professionnel",
+    "logo": "/images/brands/l-oreal-professionnel.png",
+    "sections": [
+      "beauty"
+    ],
+    "country": "",
+    "description": "L'Oreal Professionnel is a recognized beauty and personal care brand.",
+    "popularity": 71
+  }
+]

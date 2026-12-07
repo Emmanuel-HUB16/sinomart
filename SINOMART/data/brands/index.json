@@ -1,0 +1,35 @@
+{
+  "gaming": [
+    "gaming-a.json",
+    "gaming-b.json"
+  ],
+  "home": [
+    "home-a.json",
+    "home-b.json"
+  ],
+  "electronics": [
+    "electronics-a.json",
+    "electronics-b.json"
+  ],
+  "fashion": [
+    "fashion-a.json",
+    "fashion-b.json"
+  ],
+  "home-kitchen": [
+    "home-kitchen-a.json",
+    "home-kitchen-b.json"
+  ],
+  "beauty": [
+    "beauty-a.json",
+    "beauty-b.json"
+  ],
+  "deals": [
+    "deals-a.json",
+    "deals-b.json",
+    "deals-b-3.json"
+  ],
+  "kids": [
+    "kids-a.json",
+    "kids-b.json"
+  ]
+}

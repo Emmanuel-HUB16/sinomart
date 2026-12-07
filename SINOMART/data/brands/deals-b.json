@@ -1,0 +1,701 @@
+[
+  {
+    "id": "costco",
+    "name": "Costco",
+    "logo": "/images/brands/costco.png",
+    "sections": [
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "Costco is a recognized retail and shopping brand.",
+    "popularity": 87.85
+  },
+  {
+    "id": "playstation",
+    "name": "PlayStation",
+    "logo": "/images/brands/playstation.png",
+    "sections": [
+      "gaming",
+      "deals"
+    ],
+    "country": "",
+    "description": "PlayStation is a recognized gaming brand.",
+    "popularity": 87.8
+  },
+  {
+    "id": "kohl-s",
+    "name": "Kohl's",
+    "logo": "/images/brands/kohl-s.png",
+    "sections": [
+      "deals"
+    ],
+    "country": "",
+    "description": "Kohl's is a recognized retail and shopping brand.",
+    "popularity": 87.75
+  },
+  {
+    "id": "macy-s",
+    "name": "Macy's",
+    "logo": "/images/brands/macy-s.png",
+    "sections": [
+      "deals"
+    ],
+    "country": "",
+    "description": "Macy's is a recognized retail and shopping brand.",
+    "popularity": 87.7
+  },
+  {
+    "id": "uniqlo",
+    "name": "Uniqlo",
+    "logo": "/images/brands/uniqlo.png",
+    "sections": [
+      "fashion",
+      "deals"
+    ],
+    "country": "",
+    "description": "Uniqlo is a recognized fashion brand.",
+    "popularity": 87.65
+  },
+  {
+    "id": "caraway",
+    "name": "Caraway",
+    "logo": "/images/brands/caraway.png",
+    "sections": [
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "Caraway is a recognized home-kitchen brand.",
+    "popularity": 87.6
+  },
+  {
+    "id": "breville",
+    "name": "Breville",
+    "logo": "/images/brands/breville.png",
+    "sections": [
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "Breville is a recognized home-kitchen brand.",
+    "popularity": 87.55
+  },
+  {
+    "id": "patagonia",
+    "name": "Patagonia",
+    "logo": "/images/brands/patagonia.png",
+    "sections": [
+      "fashion",
+      "deals"
+    ],
+    "country": "",
+    "description": "Patagonia is a recognized fashion brand.",
+    "popularity": 87.15
+  },
+  {
+    "id": "stanley",
+    "name": "Stanley",
+    "logo": "/images/brands/stanley.png",
+    "sections": [
+      "home",
+      "deals"
+    ],
+    "country": "",
+    "description": "Stanley is a recognized home brand.",
+    "popularity": 86.95
+  },
+  {
+    "id": "ray-ban",
+    "name": "Ray-Ban",
+    "logo": "/images/brands/ray-ban.png",
+    "sections": [
+      "fashion",
+      "deals"
+    ],
+    "country": "",
+    "description": "Ray-Ban is a recognized fashion brand.",
+    "popularity": 86.85
+  },
+  {
+    "id": "clinique",
+    "name": "Clinique",
+    "logo": "/images/brands/clinique.png",
+    "sections": [
+      "beauty",
+      "deals"
+    ],
+    "country": "",
+    "description": "Clinique is a recognized beauty and personal care brand.",
+    "popularity": 86.8
+  },
+  {
+    "id": "newegg",
+    "name": "Newegg",
+    "logo": "/images/brands/newegg.png",
+    "sections": [
+      "deals"
+    ],
+    "country": "",
+    "description": "Newegg is a recognized retail and shopping brand.",
+    "popularity": 86.75
+  },
+  {
+    "id": "cuisinart",
+    "name": "Cuisinart",
+    "logo": "/images/brands/cuisinart.png",
+    "sections": [
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "Cuisinart is a recognized home-kitchen brand.",
+    "popularity": 86.65
+  },
+  {
+    "id": "greenpan",
+    "name": "GreenPan",
+    "logo": "/images/brands/greenpan.png",
+    "sections": [
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "GreenPan is a recognized home-kitchen brand.",
+    "popularity": 86.65
+  },
+  {
+    "id": "nespresso",
+    "name": "Nespresso",
+    "logo": "/images/brands/nespresso.png",
+    "sections": [
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "Nespresso is a recognized home-kitchen brand.",
+    "popularity": 86.6
+  },
+  {
+    "id": "tj-maxx",
+    "name": "TJ Maxx",
+    "logo": "/images/brands/tj-maxx.png",
+    "sections": [
+      "deals"
+    ],
+    "country": "",
+    "description": "TJ Maxx is a recognized retail and shopping brand.",
+    "popularity": 86.4
+  },
+  {
+    "id": "lego",
+    "name": "Lego",
+    "logo": "/images/brands/lego.png",
+    "sections": [
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "Lego is a recognized retail and shopping brand.",
+    "popularity": 86.15
+  },
+  {
+    "id": "kitchenaid",
+    "name": "KitchenAid",
+    "logo": "/images/brands/kitchenaid.png",
+    "sections": [
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "KitchenAid is a recognized home-kitchen brand.",
+    "popularity": 85.95
+  },
+  {
+    "id": "alibaba",
+    "name": "Alibaba",
+    "logo": "/images/brands/alibaba.png",
+    "sections": [
+      "deals"
+    ],
+    "country": "",
+    "description": "Alibaba is a recognized retail and shopping brand.",
+    "popularity": 85.85
+  },
+  {
+    "id": "new-balance",
+    "name": "New Balance",
+    "logo": "/images/brands/new-balance.png",
+    "sections": [
+      "fashion",
+      "deals"
+    ],
+    "country": "",
+    "description": "New Balance is a recognized fashion brand.",
+    "popularity": 85.85
+  },
+  {
+    "id": "nerf",
+    "name": "Nerf",
+    "logo": "/images/brands/nerf.png",
+    "sections": [
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "Nerf is a recognized retail and shopping brand.",
+    "popularity": 85.7
+  },
+  {
+    "id": "rakuten",
+    "name": "Rakuten",
+    "logo": "/images/brands/rakuten.png",
+    "sections": [
+      "deals"
+    ],
+    "country": "",
+    "description": "Rakuten is a recognized retail and shopping brand.",
+    "popularity": 85.7
+  },
+  {
+    "id": "best-buy",
+    "name": "Best Buy",
+    "logo": "/images/brands/best-buy.png",
+    "sections": [
+      "deals"
+    ],
+    "country": "",
+    "description": "Best Buy is a recognized retail and shopping brand.",
+    "popularity": 85.65
+  },
+  {
+    "id": "groupon",
+    "name": "Groupon",
+    "logo": "/images/brands/groupon.png",
+    "sections": [
+      "deals"
+    ],
+    "country": "",
+    "description": "Groupon is a recognized retail and shopping brand.",
+    "popularity": 85.6
+  },
+  {
+    "id": "revlon",
+    "name": "Revlon",
+    "logo": "/images/brands/revlon.png",
+    "sections": [
+      "beauty",
+      "deals"
+    ],
+    "country": "",
+    "description": "Revlon is a recognized beauty and personal care brand.",
+    "popularity": 85.6
+  },
+  {
+    "id": "meta",
+    "name": "Meta",
+    "logo": "/images/brands/meta.png",
+    "sections": [
+      "deals"
+    ],
+    "country": "",
+    "description": "Meta is a recognized retail and shopping brand.",
+    "popularity": 85.5
+  },
+  {
+    "id": "yeti",
+    "name": "YETI",
+    "logo": "/images/brands/yeti.png",
+    "sections": [
+      "deals"
+    ],
+    "country": "",
+    "description": "YETI is a recognized retail and shopping brand.",
+    "popularity": 85.2
+  },
+  {
+    "id": "trek",
+    "name": "Trek",
+    "logo": "/images/brands/trek.png",
+    "sections": [
+      "deals"
+    ],
+    "country": "",
+    "description": "Trek is a recognized retail and shopping brand.",
+    "popularity": 85.15
+  },
+  {
+    "id": "instant-pot",
+    "name": "Instant Pot",
+    "logo": "/images/brands/instant-pot.png",
+    "sections": [
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "Instant Pot is a recognized home-kitchen brand.",
+    "popularity": 84.85
+  },
+  {
+    "id": "maybelline",
+    "name": "Maybelline",
+    "logo": "/images/brands/maybelline.png",
+    "sections": [
+      "beauty",
+      "deals"
+    ],
+    "country": "",
+    "description": "Maybelline is a recognized beauty and personal care brand.",
+    "popularity": 84.85
+  },
+  {
+    "id": "vtech",
+    "name": "VTech",
+    "logo": "/images/brands/vtech.png",
+    "sections": [
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "VTech is a recognized retail and shopping brand.",
+    "popularity": 84.8
+  },
+  {
+    "id": "jlab",
+    "name": "JLab",
+    "logo": "/images/brands/jlab.png",
+    "sections": [
+      "deals"
+    ],
+    "country": "",
+    "description": "JLab is a recognized retail and shopping brand.",
+    "popularity": 84.75
+  },
+  {
+    "id": "neutrogena",
+    "name": "Neutrogena",
+    "logo": "/images/brands/neutrogena.png",
+    "sections": [
+      "beauty",
+      "deals"
+    ],
+    "country": "",
+    "description": "Neutrogena is a recognized beauty and personal care brand.",
+    "popularity": 84.75
+  },
+  {
+    "id": "under-armour",
+    "name": "Under Armour",
+    "logo": "/images/brands/under-armour.png",
+    "sections": [
+      "fashion",
+      "deals"
+    ],
+    "country": "",
+    "description": "Under Armour is a recognized fashion brand.",
+    "popularity": 84.65
+  },
+  {
+    "id": "nordstrom",
+    "name": "Nordstrom",
+    "logo": "/images/brands/nordstrom.png",
+    "sections": [
+      "deals"
+    ],
+    "country": "",
+    "description": "Nordstrom is a recognized retail and shopping brand.",
+    "popularity": 84.5
+  },
+  {
+    "id": "marshalls",
+    "name": "Marshalls",
+    "logo": "/images/brands/marshalls.png",
+    "sections": [
+      "deals"
+    ],
+    "country": "",
+    "description": "Marshalls is a recognized retail and shopping brand.",
+    "popularity": 84.35
+  },
+  {
+    "id": "rubbermaid",
+    "name": "Rubbermaid",
+    "logo": "/images/brands/rubbermaid.png",
+    "sections": [
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "Rubbermaid is a recognized home-kitchen brand.",
+    "popularity": 84.2
+  },
+  {
+    "id": "mattel",
+    "name": "Mattel",
+    "logo": "/images/brands/mattel.png",
+    "sections": [
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "Mattel is a recognized retail and shopping brand.",
+    "popularity": 84.05
+  },
+  {
+    "id": "tuft-needle",
+    "name": "Tuft & Needle",
+    "logo": "/images/brands/tuft-needle.png",
+    "sections": [
+      "home",
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "Tuft & Needle is a recognized home brand.",
+    "popularity": 84.05
+  },
+  {
+    "id": "hasbro",
+    "name": "Hasbro",
+    "logo": "/images/brands/hasbro.png",
+    "sections": [
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "Hasbro is a recognized retail and shopping brand.",
+    "popularity": 84
+  },
+  {
+    "id": "sam-s-club",
+    "name": "Sam's Club",
+    "logo": "/images/brands/sam-s-club.png",
+    "sections": [
+      "deals"
+    ],
+    "country": "",
+    "description": "Sam's Club is a recognized retail and shopping brand.",
+    "popularity": 83.8
+  },
+  {
+    "id": "calvin-klein",
+    "name": "Calvin Klein",
+    "logo": "/images/brands/calvin-klein.png",
+    "sections": [
+      "fashion",
+      "deals"
+    ],
+    "country": "",
+    "description": "Calvin Klein is a recognized fashion brand.",
+    "popularity": 83.75
+  },
+  {
+    "id": "home-depot",
+    "name": "Home Depot",
+    "logo": "/images/brands/home-depot.png",
+    "sections": [
+      "deals"
+    ],
+    "country": "",
+    "description": "Home Depot is a recognized retail and shopping brand.",
+    "popularity": 83.6
+  },
+  {
+    "id": "burlington",
+    "name": "Burlington",
+    "logo": "/images/brands/burlington.png",
+    "sections": [
+      "deals"
+    ],
+    "country": "",
+    "description": "Burlington is a recognized retail and shopping brand.",
+    "popularity": 83.25
+  },
+  {
+    "id": "aliexpress",
+    "name": "AliExpress",
+    "logo": "/images/brands/aliexpress.png",
+    "sections": [
+      "deals"
+    ],
+    "country": "",
+    "description": "AliExpress is a recognized retail and shopping brand.",
+    "popularity": 83.1
+  },
+  {
+    "id": "the-ordinary",
+    "name": "The Ordinary",
+    "logo": "/images/brands/the-ordinary.png",
+    "sections": [
+      "beauty",
+      "deals"
+    ],
+    "country": "",
+    "description": "The Ordinary is a recognized beauty and personal care brand.",
+    "popularity": 82.95
+  },
+  {
+    "id": "crayola",
+    "name": "Crayola",
+    "logo": "/images/brands/crayola.png",
+    "sections": [
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "Crayola is a recognized retail and shopping brand.",
+    "popularity": 82.85
+  },
+  {
+    "id": "ashley-furniture",
+    "name": "Ashley Furniture",
+    "logo": "/images/brands/ashley-furniture.png",
+    "sections": [
+      "home",
+      "deals"
+    ],
+    "country": "",
+    "description": "Ashley Furniture is a recognized home brand.",
+    "popularity": 82.7
+  },
+  {
+    "id": "michael-kors",
+    "name": "Michael Kors",
+    "logo": "/images/brands/michael-kors.png",
+    "sections": [
+      "fashion",
+      "deals"
+    ],
+    "country": "",
+    "description": "Michael Kors is a recognized fashion brand.",
+    "popularity": 82.65
+  },
+  {
+    "id": "coleman",
+    "name": "Coleman",
+    "logo": "/images/brands/coleman.png",
+    "sections": [
+      "deals"
+    ],
+    "country": "",
+    "description": "Coleman is a recognized retail and shopping brand.",
+    "popularity": 82.35
+  },
+  {
+    "id": "the-north-face",
+    "name": "The North Face",
+    "logo": "/images/brands/the-north-face.png",
+    "sections": [
+      "fashion",
+      "deals"
+    ],
+    "country": "",
+    "description": "The North Face is a recognized fashion brand.",
+    "popularity": 82.2
+  },
+  {
+    "id": "black-decker",
+    "name": "Black+Decker",
+    "logo": "/images/brands/black-decker.png",
+    "sections": [
+      "home",
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "Black+Decker is a recognized home brand.",
+    "popularity": 82
+  },
+  {
+    "id": "bed-bath-beyond",
+    "name": "Bed Bath & Beyond",
+    "logo": "/images/brands/bed-bath-beyond.png",
+    "sections": [
+      "home",
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "Bed Bath & Beyond is a recognized home brand.",
+    "popularity": 81.85
+  },
+  {
+    "id": "play-doh",
+    "name": "Play-Doh",
+    "logo": "/images/brands/play-doh.png",
+    "sections": [
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "Play-Doh is a recognized retail and shopping brand.",
+    "popularity": 81.75
+  },
+  {
+    "id": "campsite",
+    "name": "Campsite",
+    "logo": "/images/brands/campsite.png",
+    "sections": [
+      "deals"
+    ],
+    "country": "",
+    "description": "Campsite is a recognized retail and shopping brand.",
+    "popularity": 81
+  },
+  {
+    "id": "audio-technica",
+    "name": "Audio-Technica",
+    "logo": "/images/brands/audio-technica.png",
+    "sections": [
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Audio-Technica is a recognized electronics brand.",
+    "popularity": 80.95
+  },
+  {
+    "id": "allswell",
+    "name": "Allswell",
+    "logo": "/images/brands/allswell.png",
+    "sections": [
+      "deals"
+    ],
+    "country": "",
+    "description": "Allswell is a recognized retail and shopping brand.",
+    "popularity": 80.8
+  },
+  {
+    "id": "livingsocial",
+    "name": "LivingSocial",
+    "logo": "/images/brands/livingsocial.png",
+    "sections": [
+      "deals"
+    ],
+    "country": "",
+    "description": "LivingSocial is a recognized retail and shopping brand.",
+    "popularity": 80.55
+  },
+  {
+    "id": "nordstrom-rack",
+    "name": "Nordstrom Rack",
+    "logo": "/images/brands/nordstrom-rack.png",
+    "sections": [
+      "deals"
+    ],
+    "country": "",
+    "description": "Nordstrom Rack is a recognized retail and shopping brand.",
+    "popularity": 79.45
+  },
+  {
+    "id": "skullcandy",
+    "name": "Skullcandy",
+    "logo": "/images/brands/skullcandy.png",
+    "sections": [
+      "deals"
+    ],
+    "country": "",
+    "description": "Skullcandy is a recognized retail and shopping brand.",
+    "popularity": 78.7
+  }
+]

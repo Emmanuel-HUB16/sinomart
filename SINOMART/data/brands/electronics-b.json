@@ -1,0 +1,556 @@
+[
+  {
+    "id": "oneplus",
+    "name": "OnePlus",
+    "logo": "/images/brands/oneplus.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "OnePlus is a recognized electronics brand.",
+    "popularity": 89.05
+  },
+  {
+    "id": "marshall",
+    "name": "Marshall",
+    "logo": "/images/brands/marshall.png",
+    "sections": [
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Marshall is a recognized electronics brand.",
+    "popularity": 89
+  },
+  {
+    "id": "blink",
+    "name": "Blink",
+    "logo": "/images/brands/blink.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Blink is a recognized electronics brand.",
+    "popularity": 88.95
+  },
+  {
+    "id": "samsung",
+    "name": "Samsung",
+    "logo": "/images/brands/samsung.png",
+    "sections": [
+      "home",
+      "electronics",
+      "home-kitchen",
+      "deals"
+    ],
+    "country": "",
+    "description": "Samsung is a recognized home brand.",
+    "popularity": 88.95
+  },
+  {
+    "id": "nothing",
+    "name": "Nothing",
+    "logo": "/images/brands/nothing.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Nothing is a recognized electronics brand.",
+    "popularity": 88.9
+  },
+  {
+    "id": "fujifilm",
+    "name": "Fujifilm",
+    "logo": "/images/brands/fujifilm.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Fujifilm is a recognized electronics brand.",
+    "popularity": 88.65
+  },
+  {
+    "id": "hisense",
+    "name": "Hisense",
+    "logo": "/images/brands/hisense.png",
+    "sections": [
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Hisense is a recognized electronics brand.",
+    "popularity": 88.65
+  },
+  {
+    "id": "philips",
+    "name": "Philips",
+    "logo": "/images/brands/philips.png",
+    "sections": [
+      "electronics",
+      "home-kitchen",
+      "beauty",
+      "deals"
+    ],
+    "country": "",
+    "description": "Philips is a recognized electronics brand.",
+    "popularity": 88.55
+  },
+  {
+    "id": "pioneer",
+    "name": "Pioneer",
+    "logo": "/images/brands/pioneer.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Pioneer is a recognized electronics brand.",
+    "popularity": 88.45
+  },
+  {
+    "id": "insta360",
+    "name": "Insta360",
+    "logo": "/images/brands/insta360.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Insta360 is a recognized electronics brand.",
+    "popularity": 88.3
+  },
+  {
+    "id": "amazon",
+    "name": "Amazon",
+    "logo": "/images/brands/amazon.png",
+    "sections": [
+      "electronics",
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "Amazon is a recognized electronics brand.",
+    "popularity": 88.2
+  },
+  {
+    "id": "adata",
+    "name": "ADATA",
+    "logo": "/images/brands/adata.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "ADATA is a recognized electronics brand.",
+    "popularity": 88.15
+  },
+  {
+    "id": "kindle",
+    "name": "Kindle",
+    "logo": "/images/brands/kindle.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Kindle is a recognized electronics brand.",
+    "popularity": 88.15
+  },
+  {
+    "id": "sennheiser",
+    "name": "Sennheiser",
+    "logo": "/images/brands/sennheiser.png",
+    "sections": [
+      "gaming",
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Sennheiser is a recognized gaming brand.",
+    "popularity": 88.1
+  },
+  {
+    "id": "klipsch",
+    "name": "Klipsch",
+    "logo": "/images/brands/klipsch.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Klipsch is a recognized electronics brand.",
+    "popularity": 88
+  },
+  {
+    "id": "motorola",
+    "name": "Motorola",
+    "logo": "/images/brands/motorola.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Motorola is a recognized electronics brand.",
+    "popularity": 88
+  },
+  {
+    "id": "brother",
+    "name": "Brother",
+    "logo": "/images/brands/brother.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Brother is a recognized electronics brand.",
+    "popularity": 87.65
+  },
+  {
+    "id": "honor",
+    "name": "Honor",
+    "logo": "/images/brands/honor.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Honor is a recognized electronics brand.",
+    "popularity": 87.65
+  },
+  {
+    "id": "panasonic",
+    "name": "Panasonic",
+    "logo": "/images/brands/panasonic.png",
+    "sections": [
+      "electronics",
+      "home-kitchen",
+      "beauty"
+    ],
+    "country": "",
+    "description": "Panasonic is a recognized electronics brand.",
+    "popularity": 87.45
+  },
+  {
+    "id": "surface",
+    "name": "Surface",
+    "logo": "/images/brands/surface.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Surface is a recognized electronics brand.",
+    "popularity": 87.25
+  },
+  {
+    "id": "fire-tv",
+    "name": "Fire TV",
+    "logo": "/images/brands/fire-tv.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Fire TV is a recognized electronics brand.",
+    "popularity": 87.1
+  },
+  {
+    "id": "tp-link",
+    "name": "TP-Link",
+    "logo": "/images/brands/tp-link.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "TP-Link is a recognized electronics brand.",
+    "popularity": 86.8
+  },
+  {
+    "id": "netgear",
+    "name": "Netgear",
+    "logo": "/images/brands/netgear.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Netgear is a recognized electronics brand.",
+    "popularity": 86.75
+  },
+  {
+    "id": "linksys",
+    "name": "Linksys",
+    "logo": "/images/brands/linksys.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Linksys is a recognized electronics brand.",
+    "popularity": 86.65
+  },
+  {
+    "id": "sony-alpha",
+    "name": "Sony Alpha",
+    "logo": "/images/brands/sony-alpha.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Sony Alpha is a recognized electronics brand.",
+    "popularity": 86.6
+  },
+  {
+    "id": "norton",
+    "name": "Norton",
+    "logo": "/images/brands/norton.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Norton is a recognized electronics brand.",
+    "popularity": 86.55
+  },
+  {
+    "id": "mcafee",
+    "name": "McAfee",
+    "logo": "/images/brands/mcafee.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "McAfee is a recognized electronics brand.",
+    "popularity": 86.5
+  },
+  {
+    "id": "seagate",
+    "name": "Seagate",
+    "logo": "/images/brands/seagate.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Seagate is a recognized electronics brand.",
+    "popularity": 86.45
+  },
+  {
+    "id": "sandisk",
+    "name": "SanDisk",
+    "logo": "/images/brands/sandisk.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "SanDisk is a recognized electronics brand.",
+    "popularity": 86.4
+  },
+  {
+    "id": "crucial",
+    "name": "Crucial",
+    "logo": "/images/brands/crucial.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Crucial is a recognized electronics brand.",
+    "popularity": 86.35
+  },
+  {
+    "id": "dynabook",
+    "name": "Dynabook",
+    "logo": "/images/brands/dynabook.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Dynabook is a recognized electronics brand.",
+    "popularity": 86.35
+  },
+  {
+    "id": "sabrent",
+    "name": "Sabrent",
+    "logo": "/images/brands/sabrent.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Sabrent is a recognized electronics brand.",
+    "popularity": 86.25
+  },
+  {
+    "id": "asus-rog",
+    "name": "ASUS ROG",
+    "logo": "/images/brands/asus-rog.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "ASUS ROG is a recognized electronics brand.",
+    "popularity": 85.7
+  },
+  {
+    "id": "ubiquiti",
+    "name": "Ubiquiti",
+    "logo": "/images/brands/ubiquiti.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Ubiquiti is a recognized electronics brand.",
+    "popularity": 85.6
+  },
+  {
+    "id": "synology",
+    "name": "Synology",
+    "logo": "/images/brands/synology.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Synology is a recognized electronics brand.",
+    "popularity": 85.55
+  },
+  {
+    "id": "framework",
+    "name": "Framework",
+    "logo": "/images/brands/framework.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Framework is a recognized electronics brand.",
+    "popularity": 85.3
+  },
+  {
+    "id": "kingston",
+    "name": "Kingston",
+    "logo": "/images/brands/kingston.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Kingston is a recognized electronics brand.",
+    "popularity": 85.3
+  },
+  {
+    "id": "qualcomm",
+    "name": "Qualcomm",
+    "logo": "/images/brands/qualcomm.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Qualcomm is a recognized electronics brand.",
+    "popularity": 84.9
+  },
+  {
+    "id": "mediatek",
+    "name": "MediaTek",
+    "logo": "/images/brands/mediatek.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "MediaTek is a recognized electronics brand.",
+    "popularity": 84.85
+  },
+  {
+    "id": "broadcom",
+    "name": "Broadcom",
+    "logo": "/images/brands/broadcom.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Broadcom is a recognized electronics brand.",
+    "popularity": 84.8
+  },
+  {
+    "id": "transcend",
+    "name": "Transcend",
+    "logo": "/images/brands/transcend.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Transcend is a recognized electronics brand.",
+    "popularity": 84.2
+  },
+  {
+    "id": "canon-pixma",
+    "name": "Canon PIXMA",
+    "logo": "/images/brands/canon-pixma.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Canon PIXMA is a recognized electronics brand.",
+    "popularity": 83.6
+  },
+  {
+    "id": "fairphone",
+    "name": "Fairphone",
+    "logo": "/images/brands/fairphone.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Fairphone is a recognized electronics brand.",
+    "popularity": 83.6
+  },
+  {
+    "id": "bang-olufsen",
+    "name": "Bang & Olufsen",
+    "logo": "/images/brands/bang-olufsen.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Bang & Olufsen is a recognized electronics brand.",
+    "popularity": 83.4
+  },
+  {
+    "id": "bowers-wilkins",
+    "name": "Bowers & Wilkins",
+    "logo": "/images/brands/bowers-wilkins.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Bowers & Wilkins is a recognized electronics brand.",
+    "popularity": 81.35
+  },
+  {
+    "id": "audio-technica",
+    "name": "Audio-Technica",
+    "logo": "/images/brands/audio-technica.png",
+    "sections": [
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Audio-Technica is a recognized electronics brand.",
+    "popularity": 80.95
+  },
+  {
+    "id": "jbl-professional",
+    "name": "JBL Professional",
+    "logo": "/images/brands/jbl-professional.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "JBL Professional is a recognized electronics brand.",
+    "popularity": 78.75
+  },
+  {
+    "id": "western-digital",
+    "name": "Western Digital",
+    "logo": "/images/brands/western-digital.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Western Digital is a recognized electronics brand.",
+    "popularity": 78.5
+  },
+  {
+    "id": "bose-professional",
+    "name": "Bose Professional",
+    "logo": "/images/brands/bose-professional.png",
+    "sections": [
+      "electronics"
+    ],
+    "country": "",
+    "description": "Bose Professional is a recognized electronics brand.",
+    "popularity": 77.8
+  }
+]

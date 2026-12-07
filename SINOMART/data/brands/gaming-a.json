@@ -1,0 +1,693 @@
+[
+  {
+    "id": "msi",
+    "name": "MSI",
+    "logo": "/images/brands/msi.png",
+    "sections": [
+      "gaming",
+      "electronics"
+    ],
+    "country": "",
+    "description": "MSI is a recognized gaming brand.",
+    "popularity": 96.45
+  },
+  {
+    "id": "amd",
+    "name": "AMD",
+    "logo": "/images/brands/amd.png",
+    "sections": [
+      "gaming",
+      "electronics"
+    ],
+    "country": "",
+    "description": "AMD is a recognized gaming brand.",
+    "popularity": 96.35
+  },
+  {
+    "id": "sony",
+    "name": "Sony",
+    "logo": "/images/brands/sony.png",
+    "sections": [
+      "gaming",
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Sony is a recognized gaming brand.",
+    "popularity": 96
+  },
+  {
+    "id": "asus",
+    "name": "ASUS",
+    "logo": "/images/brands/asus.png",
+    "sections": [
+      "gaming",
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "ASUS is a recognized gaming brand.",
+    "popularity": 95.6
+  },
+  {
+    "id": "acer",
+    "name": "Acer",
+    "logo": "/images/brands/acer.png",
+    "sections": [
+      "gaming",
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Acer is a recognized gaming brand.",
+    "popularity": 95.55
+  },
+  {
+    "id": "nzxt",
+    "name": "NZXT",
+    "logo": "/images/brands/nzxt.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "NZXT is a recognized gaming brand.",
+    "popularity": 95.4
+  },
+  {
+    "id": "ea",
+    "name": "EA",
+    "logo": "/images/brands/ea.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "EA is a recognized gaming brand.",
+    "popularity": 95.2
+  },
+  {
+    "id": "jbl",
+    "name": "JBL",
+    "logo": "/images/brands/jbl.png",
+    "sections": [
+      "gaming",
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "JBL is a recognized gaming brand.",
+    "popularity": 95
+  },
+  {
+    "id": "pdp",
+    "name": "PDP",
+    "logo": "/images/brands/pdp.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "PDP is a recognized gaming brand.",
+    "popularity": 94.95
+  },
+  {
+    "id": "razer",
+    "name": "Razer",
+    "logo": "/images/brands/razer.png",
+    "sections": [
+      "gaming",
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Razer is a recognized gaming brand.",
+    "popularity": 94.85
+  },
+  {
+    "id": "xbox",
+    "name": "Xbox",
+    "logo": "/images/brands/xbox.png",
+    "sections": [
+      "gaming",
+      "deals"
+    ],
+    "country": "",
+    "description": "Xbox is a recognized gaming brand.",
+    "popularity": 94.85
+  },
+  {
+    "id": "krk",
+    "name": "KRK",
+    "logo": "/images/brands/krk.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "KRK is a recognized gaming brand.",
+    "popularity": 94.8
+  },
+  {
+    "id": "aoc",
+    "name": "AOC",
+    "logo": "/images/brands/aoc.png",
+    "sections": [
+      "gaming",
+      "electronics"
+    ],
+    "country": "",
+    "description": "AOC is a recognized gaming brand.",
+    "popularity": 94.6
+  },
+  {
+    "id": "hori",
+    "name": "Hori",
+    "logo": "/images/brands/hori.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Hori is a recognized gaming brand.",
+    "popularity": 94.55
+  },
+  {
+    "id": "2k",
+    "name": "2K",
+    "logo": "/images/brands/2k.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "2K is a recognized gaming brand.",
+    "popularity": 94.5
+  },
+  {
+    "id": "benq",
+    "name": "BenQ",
+    "logo": "/images/brands/benq.png",
+    "sections": [
+      "gaming",
+      "electronics"
+    ],
+    "country": "",
+    "description": "BenQ is a recognized gaming brand.",
+    "popularity": 94.45
+  },
+  {
+    "id": "intel",
+    "name": "Intel",
+    "logo": "/images/brands/intel.png",
+    "sections": [
+      "gaming",
+      "electronics"
+    ],
+    "country": "",
+    "description": "Intel is a recognized gaming brand.",
+    "popularity": 94.3
+  },
+  {
+    "id": "valve",
+    "name": "Valve",
+    "logo": "/images/brands/valve.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Valve is a recognized gaming brand.",
+    "popularity": 94.2
+  },
+  {
+    "id": "epos",
+    "name": "EPOS",
+    "logo": "/images/brands/epos.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "EPOS is a recognized gaming brand.",
+    "popularity": 94.05
+  },
+  {
+    "id": "astro",
+    "name": "ASTRO",
+    "logo": "/images/brands/astro.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "ASTRO is a recognized gaming brand.",
+    "popularity": 93.95
+  },
+  {
+    "id": "hyperx",
+    "name": "HyperX",
+    "logo": "/images/brands/hyperx.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "HyperX is a recognized gaming brand.",
+    "popularity": 93.65
+  },
+  {
+    "id": "nyko",
+    "name": "Nyko",
+    "logo": "/images/brands/nyko.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Nyko is a recognized gaming brand.",
+    "popularity": 93.4
+  },
+  {
+    "id": "nvidia",
+    "name": "NVIDIA",
+    "logo": "/images/brands/nvidia.png",
+    "sections": [
+      "gaming",
+      "electronics"
+    ],
+    "country": "",
+    "description": "NVIDIA is a recognized gaming brand.",
+    "popularity": 93.25
+  },
+  {
+    "id": "roccat",
+    "name": "ROCCAT",
+    "logo": "/images/brands/roccat.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "ROCCAT is a recognized gaming brand.",
+    "popularity": 93.05
+  },
+  {
+    "id": "nacon",
+    "name": "Nacon",
+    "logo": "/images/brands/nacon.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Nacon is a recognized gaming brand.",
+    "popularity": 92.85
+  },
+  {
+    "id": "sega",
+    "name": "Sega",
+    "logo": "/images/brands/sega.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Sega is a recognized gaming brand.",
+    "popularity": 92.85
+  },
+  {
+    "id": "8bitdo",
+    "name": "8BitDo",
+    "logo": "/images/brands/8bitdo.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "8BitDo is a recognized gaming brand.",
+    "popularity": 92.7
+  },
+  {
+    "id": "corsair",
+    "name": "Corsair",
+    "logo": "/images/brands/corsair.png",
+    "sections": [
+      "gaming",
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Corsair is a recognized gaming brand.",
+    "popularity": 92.7
+  },
+  {
+    "id": "snk",
+    "name": "SNK",
+    "logo": "/images/brands/snk.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "SNK is a recognized gaming brand.",
+    "popularity": 92.4
+  },
+  {
+    "id": "tobii",
+    "name": "Tobii",
+    "logo": "/images/brands/tobii.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Tobii is a recognized gaming brand.",
+    "popularity": 92.35
+  },
+  {
+    "id": "cougar",
+    "name": "Cougar",
+    "logo": "/images/brands/cougar.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Cougar is a recognized gaming brand.",
+    "popularity": 92.2
+  },
+  {
+    "id": "nintendo",
+    "name": "Nintendo",
+    "logo": "/images/brands/nintendo.png",
+    "sections": [
+      "gaming",
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "Nintendo is a recognized gaming brand.",
+    "popularity": 91.9
+  },
+  {
+    "id": "logitech",
+    "name": "Logitech",
+    "logo": "/images/brands/logitech.png",
+    "sections": [
+      "gaming",
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Logitech is a recognized gaming brand.",
+    "popularity": 91.8
+  },
+  {
+    "id": "elgato",
+    "name": "Elgato",
+    "logo": "/images/brands/elgato.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Elgato is a recognized gaming brand.",
+    "popularity": 91.75
+  },
+  {
+    "id": "gamesir",
+    "name": "GameSir",
+    "logo": "/images/brands/gamesir.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "GameSir is a recognized gaming brand.",
+    "popularity": 91.75
+  },
+  {
+    "id": "fanatec",
+    "name": "Fanatec",
+    "logo": "/images/brands/fanatec.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Fanatec is a recognized gaming brand.",
+    "popularity": 91.6
+  },
+  {
+    "id": "powera",
+    "name": "PowerA",
+    "logo": "/images/brands/powera.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "PowerA is a recognized gaming brand.",
+    "popularity": 91.45
+  },
+  {
+    "id": "rare",
+    "name": "Rare",
+    "logo": "/images/brands/rare.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Rare is a recognized gaming brand.",
+    "popularity": 91.35
+  },
+  {
+    "id": "gigabyte",
+    "name": "GIGABYTE",
+    "logo": "/images/brands/gigabyte.png",
+    "sections": [
+      "gaming",
+      "electronics"
+    ],
+    "country": "",
+    "description": "GIGABYTE is a recognized gaming brand.",
+    "popularity": 91.15
+  },
+  {
+    "id": "capcom",
+    "name": "Capcom",
+    "logo": "/images/brands/capcom.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Capcom is a recognized gaming brand.",
+    "popularity": 90.95
+  },
+  {
+    "id": "microsoft",
+    "name": "Microsoft",
+    "logo": "/images/brands/microsoft.png",
+    "sections": [
+      "gaming",
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Microsoft is a recognized gaming brand.",
+    "popularity": 90.95
+  },
+  {
+    "id": "konami",
+    "name": "Konami",
+    "logo": "/images/brands/konami.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Konami is a recognized gaming brand.",
+    "popularity": 90.75
+  },
+  {
+    "id": "alienware",
+    "name": "Alienware",
+    "logo": "/images/brands/alienware.png",
+    "sections": [
+      "gaming",
+      "electronics"
+    ],
+    "country": "",
+    "description": "Alienware is a recognized gaming brand.",
+    "popularity": 90.5
+  },
+  {
+    "id": "mad-catz",
+    "name": "Mad Catz",
+    "logo": "/images/brands/mad-catz.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Mad Catz is a recognized gaming brand.",
+    "popularity": 90.5
+  },
+  {
+    "id": "atari",
+    "name": "Atari",
+    "logo": "/images/brands/atari.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Atari is a recognized gaming brand.",
+    "popularity": 90.45
+  },
+  {
+    "id": "andaseat",
+    "name": "AndaSeat",
+    "logo": "/images/brands/andaseat.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "AndaSeat is a recognized gaming brand.",
+    "popularity": 90.25
+  },
+  {
+    "id": "ubisoft",
+    "name": "Ubisoft",
+    "logo": "/images/brands/ubisoft.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Ubisoft is a recognized gaming brand.",
+    "popularity": 90.25
+  },
+  {
+    "id": "pimax",
+    "name": "Pimax",
+    "logo": "/images/brands/pimax.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Pimax is a recognized gaming brand.",
+    "popularity": 90.05
+  },
+  {
+    "id": "bungie",
+    "name": "Bungie",
+    "logo": "/images/brands/bungie.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Bungie is a recognized gaming brand.",
+    "popularity": 89.95
+  },
+  {
+    "id": "ncsoft",
+    "name": "NCSOFT",
+    "logo": "/images/brands/ncsoft.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "NCSOFT is a recognized gaming brand.",
+    "popularity": 89.55
+  },
+  {
+    "id": "viewsonic",
+    "name": "ViewSonic",
+    "logo": "/images/brands/viewsonic.png",
+    "sections": [
+      "gaming",
+      "electronics"
+    ],
+    "country": "",
+    "description": "ViewSonic is a recognized gaming brand.",
+    "popularity": 89.4
+  },
+  {
+    "id": "secretlab",
+    "name": "Secretlab",
+    "logo": "/images/brands/secretlab.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Secretlab is a recognized gaming brand.",
+    "popularity": 89.35
+  },
+  {
+    "id": "vertagear",
+    "name": "Vertagear",
+    "logo": "/images/brands/vertagear.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Vertagear is a recognized gaming brand.",
+    "popularity": 89.3
+  },
+  {
+    "id": "oculus",
+    "name": "Oculus",
+    "logo": "/images/brands/oculus.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Oculus is a recognized gaming brand.",
+    "popularity": 89.1
+  },
+  {
+    "id": "steelseries",
+    "name": "SteelSeries",
+    "logo": "/images/brands/steelseries.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "SteelSeries is a recognized gaming brand.",
+    "popularity": 88.75
+  },
+  {
+    "id": "bethesda",
+    "name": "Bethesda",
+    "logo": "/images/brands/bethesda.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Bethesda is a recognized gaming brand.",
+    "popularity": 88.7
+  },
+  {
+    "id": "sennheiser",
+    "name": "Sennheiser",
+    "logo": "/images/brands/sennheiser.png",
+    "sections": [
+      "gaming",
+      "electronics",
+      "deals"
+    ],
+    "country": "",
+    "description": "Sennheiser is a recognized gaming brand.",
+    "popularity": 88.1
+  },
+  {
+    "id": "scuf-gaming",
+    "name": "Scuf Gaming",
+    "logo": "/images/brands/scuf-gaming.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "Scuf Gaming is a recognized gaming brand.",
+    "popularity": 87.9
+  },
+  {
+    "id": "playstation",
+    "name": "PlayStation",
+    "logo": "/images/brands/playstation.png",
+    "sections": [
+      "gaming",
+      "deals"
+    ],
+    "country": "",
+    "description": "PlayStation is a recognized gaming brand.",
+    "popularity": 87.8
+  },
+  {
+    "id": "hp-omen",
+    "name": "HP OMEN",
+    "logo": "/images/brands/hp-omen.png",
+    "sections": [
+      "gaming"
+    ],
+    "country": "",
+    "description": "HP OMEN is a recognized gaming brand.",
+    "popularity": 87.75
+  }
+]

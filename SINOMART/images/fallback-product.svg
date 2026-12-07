@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Product photo unavailable">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5f7fa"/>
+      <stop offset="100%" stop-color="#e8eef6"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="300" cy="265" r="88" fill="#ffffff" stroke="#d5deea" stroke-width="3"/>
+  <path d="M256 292l28-34 22 24 20-26 30 36H256z" fill="#c7d4e4"/>
+  <circle cx="277" cy="242" r="10" fill="#d97726" opacity="0.85"/>
+  <text x="300" y="395" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#173b70">SinoMart</text>
+  <text x="300" y="425" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#667085">Image temporarily unavailable</text>
+</svg>

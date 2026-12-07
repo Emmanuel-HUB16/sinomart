@@ -1,0 +1,576 @@
+[
+  {
+    "id": "lego-city",
+    "name": "LEGO City",
+    "logo": "/images/brands/lego-city.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "LEGO City is a recognized children's and family brand.",
+    "popularity": 81.2
+  },
+  {
+    "id": "uppababy",
+    "name": "UPPAbaby",
+    "logo": "/images/brands/uppababy.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "UPPAbaby is a recognized children's and family brand.",
+    "popularity": 81.15
+  },
+  {
+    "id": "spin-master",
+    "name": "Spin Master",
+    "logo": "/images/brands/spin-master.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Spin Master is a recognized children's and family brand.",
+    "popularity": 81.1
+  },
+  {
+    "id": "ergobaby",
+    "name": "Ergobaby",
+    "logo": "/images/brands/ergobaby.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Ergobaby is a recognized children's and family brand.",
+    "popularity": 80.95
+  },
+  {
+    "id": "peppa-pig",
+    "name": "Peppa Pig",
+    "logo": "/images/brands/peppa-pig.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Peppa Pig is a recognized children's and family brand.",
+    "popularity": 80.8
+  },
+  {
+    "id": "cocomelon",
+    "name": "Cocomelon",
+    "logo": "/images/brands/cocomelon.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Cocomelon is a recognized children's and family brand.",
+    "popularity": 80.7
+  },
+  {
+    "id": "munchkin",
+    "name": "Munchkin",
+    "logo": "/images/brands/munchkin.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Munchkin is a recognized children's and family brand.",
+    "popularity": 80.65
+  },
+  {
+    "id": "radio-flyer",
+    "name": "Radio Flyer",
+    "logo": "/images/brands/radio-flyer.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Radio Flyer is a recognized children's and family brand.",
+    "popularity": 80.65
+  },
+  {
+    "id": "gapkids",
+    "name": "GapKids",
+    "logo": "/images/brands/gapkids.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "GapKids is a recognized children's and family brand.",
+    "popularity": 80.6
+  },
+  {
+    "id": "primary",
+    "name": "Primary",
+    "logo": "/images/brands/primary.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Primary is a recognized children's and family brand.",
+    "popularity": 80.55
+  },
+  {
+    "id": "babybjorn",
+    "name": "BabyBjörn",
+    "logo": "/images/brands/babybjorn.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "BabyBjörn is a recognized children's and family brand.",
+    "popularity": 80.5
+  },
+  {
+    "id": "lego-duplo",
+    "name": "LEGO DUPLO",
+    "logo": "/images/brands/lego-duplo.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "LEGO DUPLO is a recognized children's and family brand.",
+    "popularity": 80.3
+  },
+  {
+    "id": "magna-tiles",
+    "name": "Magna-Tiles",
+    "logo": "/images/brands/magna-tiles.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Magna-Tiles is a recognized children's and family brand.",
+    "popularity": 80.25
+  },
+  {
+    "id": "jellycat",
+    "name": "Jellycat",
+    "logo": "/images/brands/jellycat.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Jellycat is a recognized children's and family brand.",
+    "popularity": 80.15
+  },
+  {
+    "id": "baby-alive",
+    "name": "Baby Alive",
+    "logo": "/images/brands/baby-alive.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Baby Alive is a recognized children's and family brand.",
+    "popularity": 80
+  },
+  {
+    "id": "inglesina",
+    "name": "Inglesina",
+    "logo": "/images/brands/inglesina.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Inglesina is a recognized children's and family brand.",
+    "popularity": 80
+  },
+  {
+    "id": "h-m-kids",
+    "name": "H&M Kids",
+    "logo": "/images/brands/h-m-kids.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "H&M Kids is a recognized children's and family brand.",
+    "popularity": 79.95
+  },
+  {
+    "id": "paw-patrol",
+    "name": "PAW Patrol",
+    "logo": "/images/brands/paw-patrol.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "PAW Patrol is a recognized children's and family brand.",
+    "popularity": 79.9
+  },
+  {
+    "id": "carter-s",
+    "name": "Carter's",
+    "logo": "/images/brands/carter-s.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Carter's is a recognized children's and family brand.",
+    "popularity": 79.7
+  },
+  {
+    "id": "little-tikes",
+    "name": "Little Tikes",
+    "logo": "/images/brands/little-tikes.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Little Tikes is a recognized children's and family brand.",
+    "popularity": 79.7
+  },
+  {
+    "id": "jakks-pacific",
+    "name": "Jakks Pacific",
+    "logo": "/images/brands/jakks-pacific.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Jakks Pacific is a recognized children's and family brand.",
+    "popularity": 79.05
+  },
+  {
+    "id": "peg-perego",
+    "name": "Peg Perego",
+    "logo": "/images/brands/peg-perego.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Peg Perego is a recognized children's and family brand.",
+    "popularity": 79.05
+  },
+  {
+    "id": "ravensburger",
+    "name": "Ravensburger",
+    "logo": "/images/brands/ravensburger.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Ravensburger is a recognized children's and family brand.",
+    "popularity": 78.95
+  },
+  {
+    "id": "zara-kids",
+    "name": "Zara Kids",
+    "logo": "/images/brands/zara-kids.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Zara Kids is a recognized children's and family brand.",
+    "popularity": 78.9
+  },
+  {
+    "id": "manhattan-toy",
+    "name": "Manhattan Toy",
+    "logo": "/images/brands/manhattan-toy.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Manhattan Toy is a recognized children's and family brand.",
+    "popularity": 78.85
+  },
+  {
+    "id": "nike-kids",
+    "name": "Nike Kids",
+    "logo": "/images/brands/nike-kids.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Nike Kids is a recognized children's and family brand.",
+    "popularity": 78.85
+  },
+  {
+    "id": "dr-brown-s",
+    "name": "Dr. Brown's",
+    "logo": "/images/brands/dr-brown-s.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Dr. Brown's is a recognized children's and family brand.",
+    "popularity": 78.75
+  },
+  {
+    "id": "toys-r-us",
+    "name": "Toys R Us",
+    "logo": "/images/brands/toys-r-us.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Toys R Us is a recognized children's and family brand.",
+    "popularity": 78.5
+  },
+  {
+    "id": "lego-technic",
+    "name": "LEGO Technic",
+    "logo": "/images/brands/lego-technic.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "LEGO Technic is a recognized children's and family brand.",
+    "popularity": 78.25
+  },
+  {
+    "id": "crate-kids",
+    "name": "Crate & Kids",
+    "logo": "/images/brands/crate-kids.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Crate & Kids is a recognized children's and family brand.",
+    "popularity": 78.05
+  },
+  {
+    "id": "fisher-price",
+    "name": "Fisher-Price",
+    "logo": "/images/brands/fisher-price.png",
+    "sections": [
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "Fisher-Price is a recognized retail and shopping brand.",
+    "popularity": 77.95
+  },
+  {
+    "id": "melissa-doug",
+    "name": "Melissa & Doug",
+    "logo": "/images/brands/melissa-doug.png",
+    "sections": [
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "Melissa & Doug is a recognized retail and shopping brand.",
+    "popularity": 77.9
+  },
+  {
+    "id": "hasbro-gaming",
+    "name": "Hasbro Gaming",
+    "logo": "/images/brands/hasbro-gaming.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Hasbro Gaming is a recognized children's and family brand.",
+    "popularity": 77.85
+  },
+  {
+    "id": "american-girl",
+    "name": "American Girl",
+    "logo": "/images/brands/american-girl.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "American Girl is a recognized children's and family brand.",
+    "popularity": 77.1
+  },
+  {
+    "id": "adidas-kids",
+    "name": "Adidas Kids",
+    "logo": "/images/brands/adidas-kids.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Adidas Kids is a recognized children's and family brand.",
+    "popularity": 76.8
+  },
+  {
+    "id": "sesame-street",
+    "name": "Sesame Street",
+    "logo": "/images/brands/sesame-street.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Sesame Street is a recognized children's and family brand.",
+    "popularity": 76.65
+  },
+  {
+    "id": "build-a-bear",
+    "name": "Build-A-Bear",
+    "logo": "/images/brands/build-a-bear.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Build-A-Bear is a recognized children's and family brand.",
+    "popularity": 76.3
+  },
+  {
+    "id": "lego-star-wars",
+    "name": "LEGO Star Wars",
+    "logo": "/images/brands/lego-star-wars.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "LEGO Star Wars is a recognized children's and family brand.",
+    "popularity": 76.15
+  },
+  {
+    "id": "our-generation",
+    "name": "Our Generation",
+    "logo": "/images/brands/our-generation.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Our Generation is a recognized children's and family brand.",
+    "popularity": 76.05
+  },
+  {
+    "id": "my-little-pony",
+    "name": "My Little Pony",
+    "logo": "/images/brands/my-little-pony.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "My Little Pony is a recognized children's and family brand.",
+    "popularity": 75.95
+  },
+  {
+    "id": "philips-avent",
+    "name": "Philips Avent",
+    "logo": "/images/brands/philips-avent.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Philips Avent is a recognized children's and family brand.",
+    "popularity": 75.8
+  },
+  {
+    "id": "monopoly-junior",
+    "name": "Monopoly Junior",
+    "logo": "/images/brands/monopoly-junior.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Monopoly Junior is a recognized children's and family brand.",
+    "popularity": 75.7
+  },
+  {
+    "id": "tommee-tippee",
+    "name": "Tommee Tippee",
+    "logo": "/images/brands/tommee-tippee.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Tommee Tippee is a recognized children's and family brand.",
+    "popularity": 75.7
+  },
+  {
+    "id": "disney-store",
+    "name": "Disney Store",
+    "logo": "/images/brands/disney-store.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Disney Store is a recognized children's and family brand.",
+    "popularity": 75.25
+  },
+  {
+    "id": "squishmallows",
+    "name": "Squishmallows",
+    "logo": "/images/brands/squishmallows.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Squishmallows is a recognized children's and family brand.",
+    "popularity": 75.25
+  },
+  {
+    "id": "exploding-kittens",
+    "name": "Exploding Kittens",
+    "logo": "/images/brands/exploding-kittens.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Exploding Kittens is a recognized children's and family brand.",
+    "popularity": 74
+  },
+  {
+    "id": "oshkosh-b-gosh",
+    "name": "OshKosh B'gosh",
+    "logo": "/images/brands/oshkosh-b-gosh.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "OshKosh B'gosh is a recognized children's and family brand.",
+    "popularity": 73.65
+  },
+  {
+    "id": "learning-resources",
+    "name": "Learning Resources",
+    "logo": "/images/brands/learning-resources.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Learning Resources is a recognized children's and family brand.",
+    "popularity": 73.2
+  },
+  {
+    "id": "the-boppy-company",
+    "name": "The Boppy Company",
+    "logo": "/images/brands/the-boppy-company.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "The Boppy Company is a recognized children's and family brand.",
+    "popularity": 71.55
+  },
+  {
+    "id": "educational-insights",
+    "name": "Educational Insights",
+    "logo": "/images/brands/educational-insights.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Educational Insights is a recognized children's and family brand.",
+    "popularity": 71.1
+  },
+  {
+    "id": "pottery-barn-kids",
+    "name": "Pottery Barn Kids",
+    "logo": "/images/brands/pottery-barn-kids.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "Pottery Barn Kids is a recognized children's and family brand.",
+    "popularity": 71.1
+  },
+  {
+    "id": "the-children-s-place",
+    "name": "The Children's Place",
+    "logo": "/images/brands/the-children-s-place.png",
+    "sections": [
+      "kids"
+    ],
+    "country": "",
+    "description": "The Children's Place is a recognized children's and family brand.",
+    "popularity": 67.75
+  }
+]

@@ -1,0 +1,48 @@
+[
+  {
+    "id": "fisher-price",
+    "name": "Fisher-Price",
+    "logo": "/images/brands/fisher-price.png",
+    "sections": [
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "Fisher-Price is a recognized retail and shopping brand.",
+    "popularity": 77.95
+  },
+  {
+    "id": "melissa-doug",
+    "name": "Melissa & Doug",
+    "logo": "/images/brands/melissa-doug.png",
+    "sections": [
+      "deals",
+      "kids"
+    ],
+    "country": "",
+    "description": "Melissa & Doug is a recognized retail and shopping brand.",
+    "popularity": 77.9
+  },
+  {
+    "id": "amazon-basics",
+    "name": "Amazon Basics",
+    "logo": "/images/brands/amazon-basics.png",
+    "sections": [
+      "deals"
+    ],
+    "country": "",
+    "description": "Amazon Basics is a recognized retail and shopping brand.",
+    "popularity": 75.85
+  },
+  {
+    "id": "hamilton-beach",
+    "name": "Hamilton Beach",
+    "logo": "/images/brands/hamilton-beach.png",
+    "sections": [
+      "deals"
+    ],
+    "country": "",
+    "description": "Hamilton Beach is a recognized retail and shopping brand.",
+    "popularity": 74.15
+  }
+]
